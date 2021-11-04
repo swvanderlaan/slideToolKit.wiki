@@ -37,6 +37,6 @@
 #### [Administrator version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version)
 ### Legacy
 #### [Ubuntu 16.04 LTS](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu)
-#### [Ubuntu 12.04]()
+#### [Ubuntu 12.04](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-12.04)
 ### Requirements
 ## [FAQs](https://github.com/swvanderlaan/slideToolKit/wiki/FAQs)
