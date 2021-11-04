@@ -30,8 +30,8 @@
 #### slideSQLheader
 ## Installation
 ### macOSX
-#### Homebrew version
-#### Anaconda version
+#### [macOS and OS X 10.9+: Homebrew version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS-and-OS-X-10.9-:-Homebrew-version)
+#### [Anaconda version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS-and-OS-X-10.9-:-Homebrew-version)
 ### CentOS7
 #### [Anaconda version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-anaconda-version)
 #### [Administrator version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version)
