@@ -1,7 +1,4 @@
-CentOS 7 ~ Anaconda-version - slideToolkit installation instructions
-============
-
-The slideToolkit is a set of scripts that requires other programs and libraries to run. Here we explain the dependencies and show instructions on how to install these dependencies. The required dependencies can change and might break your current slideToolkit installation. 
+The **slideToolKit** is a set of scripts that requires other programs and libraries to run. Here we explain the dependencies and show instructions on how to install these dependencies. The required dependencies can change and might break your current slideToolkit installation. 
 
 Please tell us if you run into problems, it is likely we can help you out, we have done this before ;)
 
