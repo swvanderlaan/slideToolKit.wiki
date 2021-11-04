@@ -36,10 +36,10 @@ The programs and libraries you need to run the slideToolkit:
 ### Installation instructions:
 Installation instructions for macOS, OS X and Linux can be found in this wiki. *We are working on updates for `macOS: Anaconda version`!*
 
-- INSTALL - OS X 10.[8/9/10/11.[x] - Mountain Lion/Mavericks/Yosemite/El Capitan/Sierra/High Sierra. These are largely updated for using `Homebrew`, and note that these are mostly applicable to Ubuntu or CentOS6.6+ too.
-- INSTALL - CentOS 7. These are largely updated.
-- INSTALL - macOS. These are updated for `Homebrew` and a work-in-progress for `anaconda`.
-- INSTALL - Ubuntu. These still exist for legacy purposes, and are not completely up-to-date (CellProfiler instructions are incomplete for Ubuntu 12.4).
+- **OS X** (10.[8/9/10/11.[x] - Mountain Lion/Mavericks/Yosemite/El Capitan/Sierra/High Sierra). These are largely updated for using [`Homebrew`](https://github.com/swvanderlaan/slideToolKit/wiki/macOS-and-OS-X-10.9-:-Homebrew-version), and note that these are mostly applicable to Ubuntu or CentOS6.6+ too.
+- **macOS**. These are updated for [`Homebrew`](https://github.com/swvanderlaan/slideToolKit/wiki/macOS-and-OS-X-10.9-:-Homebrew-version) and a work-in-progress for [`anaconda`](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Anaconda-version).
+- **CentOS7**. These are largely updated for [administrators](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version) and [anaconda](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-anaconda-version).
+- **Ubuntu**. These still exist for legacy purposes for [16.4](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-16.04-LTS) and [12.4](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-12.04), and are not completely up-to-date (CellProfiler instructions are incomplete for Ubuntu 12.4).
 - *We have not planned to create installation instructions for Microsoft Windows. Try to run CentOS 6.6+ within [VirtualBox](https://www.virtualbox.org) instead.*
 
 *Finally a 'thank you' for the teams of ImageMagick, CellProfiler and all the other great software packages for there support and excellent software.*
