@@ -38,5 +38,5 @@
 ### Legacy
 #### [Ubuntu 16.04 LTS](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu)
 #### [Ubuntu 12.04](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-12.04)
-### [Requirements]()
+### [Requirements](https://github.com/swvanderlaan/slideToolKit/wiki/Requirements)
 ## [FAQs](https://github.com/swvanderlaan/slideToolKit/wiki/FAQs)
