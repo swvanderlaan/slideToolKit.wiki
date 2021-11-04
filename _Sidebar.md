@@ -2,12 +2,12 @@
 [Welcome to slideToolKit](https://github.com/swvanderlaan/slideToolKit/wiki)
 ## Quickstart
 ## Manual
-### Introduction
+### [Introduction](https://github.com/swvanderlaan/slideToolKit/wiki/Introduction)
 ### slideToolKit scripts
-#### slideDirectory
-#### slideInfo
-#### slideInfo.py
-#### slideExtract.py
+#### [slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)
+#### [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)
+#### [slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo.py)
+#### [slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract.py)
 #### slideRename
 #### slideConvert
 #### slideThumb
@@ -40,4 +40,4 @@
 ##### slideToolKit
 #### Ubuntu 12.04
 ### Requirements
-## FAQs
+## [FAQs](https://github.com/swvanderlaan/slideToolKit/wiki/FAQs)
