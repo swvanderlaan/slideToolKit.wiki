@@ -1,4 +1,4 @@
-In the past we created two scripts to install **slideToolKit** and **CellProfiler** on an Ubuntu system. Here we provide links to these scripts for _legacy_ purposes. In principle, given the right Ubuntu setup, these should still work. 
+In the past we created two scripts to install **slideToolKit** and **CellProfiler** on a Ubuntu 16.04 LTS system. Here we provide links to these scripts for _legacy_ purposes. In principle, given the right Ubuntu setup, these should still work. 
 
 ## Installing CellProfiler
 
