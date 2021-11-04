@@ -33,8 +33,8 @@
 #### Homebrew version
 #### Anaconda version
 ### CentOS7
-#### Anaconda version
-#### Administrator version
+#### [Anaconda version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-anaconda-version)
+#### [Administrator version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version)
 ### Legacy
 #### Ubuntu 16.04 LTS
 ##### CellProfiler
