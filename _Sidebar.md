@@ -3,6 +3,7 @@
 ## Quickstart
 ## Manual
 ### [Introduction](https://github.com/swvanderlaan/slideToolKit/wiki/Introduction)
+### [General instructions](https://github.com/swvanderlaan/slideToolKit/wiki/General-instructions)
 ### slideToolKit scripts
 #### [slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)
 #### [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)
