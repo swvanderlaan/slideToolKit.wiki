@@ -1,4 +1,4 @@
-These are instructions to install **CellProfiler** and **slideToolKit** on Ubuntu 12.04.
+In the past we provided instructions to install **slideToolKit** and **CellProfiler** on a Ubuntu 12.04 LTS system; you can find these here for _legacy_ purposes. In principle, given the right Ubuntu setup, these should still work. 
 
 #### Step 1 - Update and prepare
 The system must be up-to-date. Install updates, answer --yes to everything. Make sure you stay on version 12.04 and do not upgrade to Ubuntu 14 (Trusty Tar). This can take a while.
