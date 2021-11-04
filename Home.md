@@ -1,4 +1,4 @@
-[slideToolKit](https://github.com/swvanderlaan/slideToolKit)<img align="right" height="200" src=https://github.com/swvanderlaan/slideToolKit/blob/master/images/slideToolKit_logo_print_transparent.png>
+slideToolKit<img align="right" height="200" src=https://github.com/swvanderlaan/slideToolKit/blob/master/images/slideToolKit_logo_print_transparent.png>
 ============
 
 ## Introduction
