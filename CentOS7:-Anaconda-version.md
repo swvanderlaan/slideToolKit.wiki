@@ -1,30 +1,4 @@
-The **slideToolKit** is a set of scripts that requires other programs and libraries to run. Here we explain the dependencies and show instructions on how to install these dependencies. The required dependencies can change and might break your current slideToolkit installation. 
-
-Please tell us if you run into problems, it is likely we can help you out, we have done this before ;)
-
-I tried to create as few steps as possible with one-liners that are *easy* to read. Most of the installation is done using the commandline. You can copy/paste each example command, per block of code. For some steps you need administrator privileges. Follow the steps in consecutive order.
-
-```
-these `mono-type font` illustrate commands illustrate terminal commands. You can copy & paste these.
-```
-
-To make it easier to copy and paste, long commands that stretch over multiple lines are structed as follows:
-
-```
-Multiline commands end with a dash \
-	indent 4 spaces, and continue on the next line. \
-	Copy & paste these whole blocks of code.
-```
-
-Although we made it easy to just select, copy and paste and run these blocks of code, it is not a good practise to blindly copy and paste commands. Try to be aware about what you are doing. And never, never run `sudo` commands without a good reason to do so.
-
-NOTE: these instructions are for CentOS7 on a high-performance computer cluster, such as the HPC at the UMC Utrecht.
-
-------------
-
-## Anaconda version
-
-The HPC is managed and user do not normally have admin rights. Therefore it is advised to install a distribution of `anaconda`.
+These instructions are for CentOS7 on a high-performance computer cluster, such as the HPC at the UMC Utrecht. Any given HPC is usually managed and users do not normally have administrator rights. Therefore it is advised to install a distribution of `anaconda`. Another advantage is that using a virtual environment within an `anaconda`-installment would preserve versions of installed packages.
 
 ### Step 1: check what is available on the system
 Let's first check whether some packages are installed already.
