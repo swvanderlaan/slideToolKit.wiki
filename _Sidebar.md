@@ -30,13 +30,13 @@
 #### slideSQLheader
 ## Installation
 ### macOSX
+#### [Anaconda version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Anaconda-version)
 #### [macOS and OS X 10.9+: Homebrew version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS-and-OS-X-10.9-:-Homebrew-version)
-#### [Anaconda version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS-and-OS-X-10.9-:-Homebrew-version)
 ### CentOS7
 #### [Anaconda version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-anaconda-version)
 #### [Administrator version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version)
 ### Legacy
 #### [Ubuntu 16.04 LTS](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu)
 #### [Ubuntu 12.04](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-12.04)
-### Requirements
+### [Requirements]()
 ## [FAQs](https://github.com/swvanderlaan/slideToolKit/wiki/FAQs)
