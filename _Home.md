@@ -1,4 +1,4 @@
-## Introduction<img align="right" height="200" src=https://github.com/swvanderlaan/slideToolKit/blob/master/images/slideToolKit_logo_print_transparent.png>
+## Welcome to slideToolKit<img align="right" height="200" src=https://github.com/swvanderlaan/slideToolKit/blob/master/images/slideToolKit_logo_print_transparent.png>
 
 The devil's in the detail: ever larger biobanks and comprehensive genomics studies call for accurate, reproducible, and 'deep' phenotyping of a disease trait. Detailed analysis of histology is a powerful way of phenotyping human tissues. Microscope-assisted manual assessment of histological slides is time-consuming, liable to sampling variation, optical illusions, observer variation, and prone to human-error, which makes external validation cumbersome. Computerized quantification of digitized histological slides is often preferred as a more precise and reproducible, and sometimes more sensitive approach. Relatively few free toolkits are available for fully digitized microscopic slides, usually known as whole slide images (WSI).
 
