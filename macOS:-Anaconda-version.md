@@ -228,6 +228,32 @@ conda remove -n cp4 -all
 ```
 
 
+#### Other useful commands
+
+List all the `conda` environments available:
+
+```
+conda info --envs
+```
+
+Create new environment named as `envname`.
+
+```
+conda create --name envname
+```
+
+Remove environment and its dependencies.
+
+```
+conda remove --name envname --all
+```
+
+Clone an existing environment.
+
+```
+conda create --name clone_envname --clone envname
+```
+
 ## Step 3: test the environment
 
 And now you should not have any problem running the following script.
@@ -247,5 +273,9 @@ https://www.pyimagesearch.com/2019/01/30/macos-mojave-install-tensorflow-and-ker
 https://medium.com/swlh/how-to-setup-your-python-projects-1eb5108086b1
 
 https://towardsdatascience.com/how-to-successfully-install-anaconda-on-a-mac-and-actually-get-it-to-work-53ce18025f97
+
+https://gist.github.com/rxaviers/7360908
+
+https://github.com/CellProfiler/CellProfiler/wiki/Conda-Installation
 
 
