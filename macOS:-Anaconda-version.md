@@ -161,7 +161,7 @@ conda config --set auto_activate_base false
 ```
 
 
-## Step 2: install a virtual environment
+### Step 2: install a virtual environment
 
 Next you should create a _virtual environment_ within which we will install the required packages for **slideToolKit** and **CellProfiler**. We created a [`yml`]() which will setup a virtual environment and installs the required packages through `conda` and `pip3`.
 
@@ -171,9 +171,9 @@ Next enter the following.
 conda env create -f environment.yml
 ```
 
-### Controlling the virtual environment
+#### Controlling the virtual environment
 
-#### Activating
+##### Activating
 
 Activating (or switching between) your virtual environment(s) is easy. 
 
@@ -183,7 +183,7 @@ source activate cp4
 
 This modifies the `PATH` and `shell` variables to point your macOS to the specific `python` set-up you (just) installed. You'll note that the command prompt now indicates which `Conda` environment you are currently in by prepending `(cp4)`.
 
-#### Listing available environments
+##### Listing available environments
 
 You can also list the available environments. I tend to forget what I installed, so it comes in handy for me :see_no_evil:.
 
@@ -200,7 +200,7 @@ base                  *  /Users/username/anaconda3
 cp4                      /Users/username/anaconda3/envs/cp4
 ```
 
-#### Installing additional python packages
+##### Installing additional python packages
 
 The big advantage of using `anaconda` is that you can create a virtual environment that contains a specific set-up of `python` packages for a specific purpose. Just select your virtual environment `-n cp4` and the [package] you wish to install. 
 
@@ -211,7 +211,7 @@ conda install -n cp4 [package]
 Don't forget to specify the virtual environment, because otherwise the package will be installed in the root `python` installation.
 
 
-#### Deactivating/exiting the virtual environment
+##### Deactivating/exiting the virtual environment
 
 To end a virtual environment session, i.e. _deactivating_ or _exiting_, is easy. This will reset the `PATH` and `shell` to the base settings of macOS. 
 
@@ -219,7 +219,7 @@ To end a virtual environment session, i.e. _deactivating_ or _exiting_, is easy.
 source deactivate
 ```
 
-#### Deleting a virtual environment
+##### Deleting a virtual environment
 
 You may want to delete a specific `conda` environment. You can do this by entering the following.
 
@@ -227,8 +227,7 @@ You may want to delete a specific `conda` environment. You can do this by enteri
 conda remove -n cp4 -all
 ```
 
-
-#### Other useful commands
+##### Other useful commands
 
 List all the `conda` environments available:
 
@@ -254,7 +253,7 @@ Clone an existing environment.
 conda create --name clone_envname --clone envname
 ```
 
-## Step 3: test the environment
+### Step 3: test the environment
 
 And now you should not have any problem running the following script.
 
