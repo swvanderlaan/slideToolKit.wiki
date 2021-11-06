@@ -274,16 +274,12 @@ Printing the installed versions.
 
 --------------
 
-_Inspired by_
+<sup>_Inspired by_</sup>
 
-https://www.pyimagesearch.com/2019/01/30/macos-mojave-install-tensorflow-and-keras-for-deep-learning/
-
-https://medium.com/swlh/how-to-setup-your-python-projects-1eb5108086b1
-
-https://towardsdatascience.com/how-to-successfully-install-anaconda-on-a-mac-and-actually-get-it-to-work-53ce18025f97
-
-https://gist.github.com/rxaviers/7360908
-
-https://github.com/CellProfiler/CellProfiler/wiki/Conda-Installation
+<sup>https://www.pyimagesearch.com/2019/01/30/macos-mojave-install-tensorflow-and-keras-for-deep-learning/ <br>
+https://medium.com/swlh/how-to-setup-your-python-projects-1eb5108086b1 <br>
+https://towardsdatascience.com/how-to-successfully-install-anaconda-on-a-mac-and-actually-get-it-to-work-53ce18025f97 <br>
+https://gist.github.com/rxaviers/7360908 <br>
+https://github.com/CellProfiler/CellProfiler/wiki/Conda-Installation</sup>
 
 
