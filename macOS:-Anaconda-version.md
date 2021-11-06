@@ -261,7 +261,16 @@ And now you should not have any problem running the following script.
 python slideToolKitTest.py
 ```
 
+This will calculate your age, just for fun. But the most important is to check whether you have the right versions of `openslide`, `opencv` and `cellprofiler` installed. These should be the following.
 
+```
+Printing the installed versions.
+* Python version:  3.8.12 | packaged by conda-forge | (default, Oct 12 2021, 21:50:38)
+[Clang 11.1.0 ]
+* OpenSlide version:  1.1.2
+* OpenSlide library version:  3.4.1
+* CellProfiler version:  4.1.3
+```
 
 --------------
 
