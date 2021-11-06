@@ -98,76 +98,79 @@ brew install libharu imagemagick lzo opencv openslide libsvg
 ```
 
 ## Chapter 2: get anaconda
-Now install `anaconda` and make sure you install the `python 3.7` version, as anything higher causes issues with `TensorFlow` among others.
 
-Make sure to download the right package from the offical `anaconda` [website](https://repo.anaconda.com/archive/Anaconda3-2019.03-MacOSX-x86_64.sh), this should be `Anaconda3-2019.03-MacOSX-x86_64` for `python 3.7`.
+### Step 1a: install `anaconda`
 
-Next execute the following code.
+We require `anaconda` to have full control on the installation of required libraries and packages for `slideToolKit`, it will work with `python 3.7+`. If you want to also use this environment for deeplearning with `TensorFlow` make sure you install the `python 3.7` version of `anaconda`, `TensorFlow` is not yet optimized for newer `python` versions.
+
+If you have one of these versions already installed you can skip this step.
+
+Make sure to download the right package from the official `anaconda` website: 
+
+- [python 3.7](https://repo.anaconda.com/archive/Anaconda3-2019.03-MacOSX-x86_64.sh), this should be `Anaconda3-2019.03-MacOSX-x86_64`.
+- [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh), this should be `Anaconda3-2021.05-MacOSX-x86_64`.
+
 
 ```
-bash ~/Downloads/Anaconda3-2019.03-MacOSX-x86_64.sh
+wget https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh
 ```
 
-> ### Keep anaconda from constricting your `brew` installs
+Note that `wget` only works if you installed this via `brew` (see **Chapter 1**).
 
-> Now that you have `anaconda` in combination with `brew` you will get the below message if you run `brew doctor`. 
 
-> ```
-> brew doctor
-> Please note that these warnings are just used to help the Homebrew maintainers
-> with debugging if you file an issue. If everything you use Homebrew for is
-> working fine: please don't worry or file an issue; just ignore this. Thanks!
+Next execute the following code (we assume you chose `python 3.8`).
 
-> Warning: "config" scripts exist outside your system or Homebrew directories.
-> `./configure` scripts often look for *-config scripts to determine if
-> software packages are installed, and which additional flags to use when
-> compiling and linking.
+```
+bash ~/Downloads/Anaconda3-2021.05-MacOSX-x86_64.sh
+```
 
-> Having additional scripts in your path can confuse software installed via
-> Homebrew if the config script overrides a system or Homebrew-provided
-> script of the same name. We found the following "config" scripts:
->   /Users/username/anaconda3/bin/icu-config
->   /Users/username/anaconda3/bin/krb5-config
->   /Users/username/anaconda3/bin/freetype-config
->   /Users/username/anaconda3/bin/xslt-config
->   /Users/username/anaconda3/bin/libpng16-config
->   /Users/username/anaconda3/bin/python3.7-config
->   /Users/username/anaconda3/bin/libpng-config
->   /Users/username/anaconda3/bin/xml2-config
->   /Users/username/anaconda3/bin/python3.7m-config
->   /Users/username/anaconda3/bin/python3-config
->   /Users/username/anaconda3/bin/curl-config
->   /Users/username/anaconda3/bin/ncursesw6-config
->   /Users/username/anaconda3/bin/pcre-config
-> ```
 
-> This could be a problem, or just a nuissance. You can [change this](https://hashrocket.com/blog/posts/keep-anaconda-from-constricting-your-homebrew-installs). 
+### Step 1b: update `anaconda`
 
-> You can add the lines below to your `.bashrc` file.
 
-> ```
-> open -a BBEdit ~/.bashrc
-> ```
+If `anaconda` is available, make sure it is up-to-date.
 
-> (Or use another text-editor).
+```
+conda update -n base conda
+```
 
-> ```
-> export SANS_ANACONDA="/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
-> # added by Anaconda3 4.4.0 installer
-> export PATH="/Users/username/anaconda3/bin:$SANS_ANACONDA"
+```
+wget https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh
+```
 
-> alias perseus="export PATH="\$SANS_ANACONDA" && echo Medusa decapitated."
-> alias medusa="export PATH="/Users/username/anaconda3/bin:\$SANS_ANACONDA" && echo Perseus defeated."
+```
+bash Anaconda3-2021.05-Linux-x86_64.sh
+```
 
-> brew () {
->   perseus
->   command brew "$@"
->   medusa
-> }
-> ```
+And follow the instructions. 
 
-## Step 4: install a virtual environment package
+And don't forget to cleanup afterwards.
+
+```
+rm -v Anaconda3-2021.05-Linux-x86_64.sh
+```
+
+It could be that `anaconda` is constricting your `brew` installs, you can prevent this using [these instructions]().
+
+
+
+
+If you don't want conda to be loaded on startup, you can execute the following command.
+
+```
+conda config --set auto_activate_base false
+```
+
+
+## Step 2: update conda
+
+```
+conda update -n base conda
+```
+
+install an virtual environment package
+
 Next install the `virtual environment` package. 
 
 ```
