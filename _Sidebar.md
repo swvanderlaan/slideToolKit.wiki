@@ -31,6 +31,7 @@
 ## Installation
 ### macOSX
 #### [Anaconda version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Anaconda-version)
+##### [Anaconda vs brew](https://github.com/swvanderlaan/slideToolKit/wiki/Keep-anaconda-from-constricting-your-brew-installs)
 #### [macOS and OS X 10.9+: Homebrew version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS-and-OS-X-10.9-:-Homebrew-version)
 ### CentOS7
 #### [Anaconda version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-anaconda-version)
