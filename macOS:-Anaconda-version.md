@@ -151,9 +151,7 @@ And don't forget to cleanup afterwards.
 rm -v Anaconda3-2021.05-Linux-x86_64.sh
 ```
 
-It could be that `anaconda` is constricting your `brew` installs, you can prevent this using [these instructions]().
-
-
+It could be that `anaconda` is constricting your `brew` installs, you can prevent this using [these instructions](https://github.com/swvanderlaan/slideToolKit/wiki/Keep-anaconda-from-constricting-your-brew-installs).
 
 
 If you don't want conda to be loaded on startup, you can execute the following command.
@@ -163,89 +161,81 @@ conda config --set auto_activate_base false
 ```
 
 
-## Step 2: update conda
+## Step 2: install a virtual environment
+
+Next you should create a _virtual environment_ within which we will install the required packages for **slideToolKit** and **CellProfiler**. We created a [`yml`]() which will setup a virtual environment and installs the required packages through `conda` and `pip3`.
+
+Next enter the following.
 
 ```
-conda update -n base conda
+conda env create -f environment.yml
 ```
 
-install an virtual environment package
+### Controlling the virtual environment
 
-Next install the `virtual environment` package. 
+#### Activating
 
-```
-pip3 install virtualenv virtualenvwrapper
-```
-
-Open up a `BBEdit` window to add in the following code to `.bashrc`.
+Activating (or switching between) your virtual environment(s) is easy. 
 
 ```
-open -a BBEdit $HOME/.bashrc
+source activate cp4
 ```
 
-```
-# virtualenv and virtualenvwrapper
-export WORKON_HOME=$HOME/.virtualenvs
-export VIRTUALENVWRAPPER_PYTHON=/usr/local/bin/python3
-source /usr/local/bin/virtualenvwrapper.sh
-```
+This modifies the `PATH` and `shell` variables to point your macOS to the specific `python` set-up you (just) installed. You'll note that the command prompt now indicates which `Conda` environment you are currently in by prepending `(cp4)`.
 
+#### Listing available environments
 
-## Step 5: create a virtual environment
-Now we are ready to create a virtual environment.
+You can also list the available environments. I tend to forget what I installed, so it comes in handy for me :see_no_evil:.
 
 ```
-mkvirtualenv deeplearning -p python3
+conda env list
 ```
 
-We should also make sure to install all the required packages.
-
-Make sure you `workon` the `deeplearning` environment.
+This results in the following:
 
 ```
-workon deeplearning
+# conda environments:
+#
+base                  *  /Users/username/anaconda3
+cp4                      /Users/username/anaconda3/envs/cp4
 ```
 
-Then install the required packages.
+#### Installing additional python packages
+
+The big advantage of using `anaconda` is that you can create a virtual environment that contains a specific set-up of `python` packages for a specific purpose. Just select your virtual environment `-n cp4` and the [package] you wish to install. 
 
 ```
-pip install -r /path/to/git-deeplearning/requirements.txt
+conda install -n cp4 [package]
+```
+
+Don't forget to specify the virtual environment, because otherwise the package will be installed in the root `python` installation.
+
+
+#### Deactivating/exiting the virtual environment
+
+To end a virtual environment session, i.e. _deactivating_ or _exiting_, is easy. This will reset the `PATH` and `shell` to the base settings of macOS. 
+
+```
+source deactivate
+```
+
+#### Deleting a virtual environment
+
+You may want to delete a specific `conda` environment. You can do this by entering the following.
+
+```
+conda remove -n cp4 -all
 ```
 
 
-## Step 6: test the environment
+## Step 3: test the environment
+
 And now you should not have any problem running the following script.
 
 ```
-python DLTest.py
+python slideToolKitTest.py
 ```
 
-To `deactivate` the `deeplearning` virtual environment simply type `deactivate deeplearning`.
-
-## Step 7: get an image viewer up and running
-
-We can use the build-in deep zoomer from `openslide` to view some images locally.
-
-First install the openslide `git` in the designated `git` folder.
-
-```
-git clone https://github.com/openslide/openslide-python.git
-```
-
-Now you are ready to view some images locallly.
-
-The basic command is like below, where `-Q` stands for the quality (`100`%) in this case, and `WSI_DIRECTORY` is the directory containing slides to show.
-
-```
-python deepzoom_multiserver.py -Q 100 WSI_DIRECTORY
-```
-
-So for example in our case it would be like this.
-
-```
-python ~/git/swvanderlaan/openslide-python/examples/deepzoom/deepzoom_multiserver.py -Q 100 ~/PLINK/analyses/expressscan/Projects/slideToolKit_Development/images/
-  
-```
 
 
 --------------
