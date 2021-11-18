@@ -207,12 +207,13 @@ module load anaconda/3-8.202105 slideToolKit
 -------
 ## To do
 
-- [x] add description on installation `anaconda`.
-- [x] add description on how to create `anaconda` module.
-- [x] add description on how to install required packages for `anaconda` and `slideToolKit`.
-- [x] add description on how to create `slideToolKit` module.
-- [.] add description on how to install `cellprofiler`.
-- [x] update manual instructions .
+- [x] add description on installation `anaconda`
+- [x] add description on how to create `anaconda` module
+- [x] add description on how to install required packages for `anaconda` and `slideToolKit`
+- [x] add description on how to create `slideToolKit` module
+- [ ] update to get insync with macOS instructions
+- [ ] add description on how to install `cellprofiler`
+- [ ] update manual instructions
 
 
 
