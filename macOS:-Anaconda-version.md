@@ -97,7 +97,7 @@ Some packages to use with [`CellProfiler`](https://cellprofiler.org) and [`slide
 brew install libharu imagemagick lzo opencv openslide libsvg
 ```
 
-## Chapter 2: get anaconda
+## Chapter 2: get `conda`
 
 ### Step 1a: install `conda`
 
@@ -152,7 +152,7 @@ And don't forget to cleanup afterwards.
 rm -v Miniconda3-latest-MacOSX-arm64
 ```
 
-It could be that `anaconda` is constricting your `brew` installs, you can prevent this using [these instructions](https://github.com/swvanderlaan/slideToolKit/wiki/Keep-anaconda-from-constricting-your-brew-installs).
+It could be that `conda` is constricting your `brew` installs, you can prevent this using [these instructions](https://github.com/swvanderlaan/slideToolKit/wiki/Keep-anaconda-from-constricting-your-brew-installs).
 
 
 If you don't want conda to be loaded on startup, you can execute the following command.
@@ -170,7 +170,7 @@ You can find the `yml` here: `[PATHTO]/slideToolKit/anaconda_yml/anaconda3_8_202
 Next enter the following.
 
 ```
-conda env create -f anaconda3_8_2021_05_cp413.v2.yml
+conda env create -f conda3_8_cp413.v1.yml
 ```
 
 #### Controlling the virtual environment
