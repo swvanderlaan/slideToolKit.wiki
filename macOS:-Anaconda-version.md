@@ -99,36 +99,44 @@ brew install libharu imagemagick lzo opencv openslide libsvg
 
 ## Chapter 2: get anaconda
 
-### Step 1a: install `anaconda`
+### Step 1a: install `conda`
 
-We require `anaconda` to have full control on the installation of required libraries and packages for `slideToolKit`, it will work with `python 3.7+`. If you want to also use this environment for deeplearning with `TensorFlow` make sure you install the `python 3.7` version of `anaconda`, `TensorFlow` is not yet optimized for newer `python` versions.
+We require `conda` to have full control on the installation of required libraries and packages for `slideToolKit`, it will work with `python 3.7+`. If you want to also use this environment for deeplearning with `TensorFlow` make sure you install the `python 3.7` version of `anaconda`, `TensorFlow` is not yet optimized for newer `python` versions.
 
 If you have one of these versions already installed you can skip this step.
 
-Make sure to download the right package from the official `anaconda` website: 
+Make sure to download the right package from the offical `miniconda` [website](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-arm64.sh), this should be for `python 3.7`.
+
+You could also install `anaconda` but be aware this is a quite bloated version with a lot of things you do not necessarily need: 
 
 - [python 3.7](https://repo.anaconda.com/archive/Anaconda3-2019.03-MacOSX-x86_64.sh), this should be `Anaconda3-2019.03-MacOSX-x86_64`.
 - [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh), this should be `Anaconda3-2021.05-MacOSX-x86_64`.
 
 
 ```
-wget https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-arm64.sh
 ```
 
 Note that `wget` only works if you installed this via `brew` (see **Chapter 1**).
 
 
-Next execute the following code (we assume you chose `python 3.8`).
+Next execute the following code.
 
 ```
-bash ~/Downloads/Anaconda3-2021.05-MacOSX-x86_64.sh
+bash ~/Downloads/Miniconda3-latest-MacOSX-arm64.sh
+```
+
+Or if you chose Anaconda3:
+
+```
+bash ~/Downloads/Anaconda3-2019.03-MacOSX-x86_64.sh
 ```
 
 
-### Step 1b: update `anaconda`
+### Step 1b: update `conda`
 
 
-If `anaconda` is available, make sure it is up-to-date.
+If `conda` is available, make sure it is up-to-date.
 
 ```
 conda update -n base conda
@@ -139,7 +147,7 @@ And follow the instructions.
 And don't forget to cleanup afterwards.
 
 ```
-rm -v Anaconda3-2021.05-Linux-x86_64.sh
+rm -v Miniconda3-latest-MacOSX-arm64
 ```
 
 It could be that `anaconda` is constricting your `brew` installs, you can prevent this using [these instructions](https://github.com/swvanderlaan/slideToolKit/wiki/Keep-anaconda-from-constricting-your-brew-installs).
