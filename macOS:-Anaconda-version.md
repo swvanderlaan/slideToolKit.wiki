@@ -113,6 +113,8 @@ You could also install `anaconda` but be aware this is a quite bloated version w
 - [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh), this should be `Anaconda3-2021.05-MacOSX-x86_64`.
 
 
+> Note: one other thing, we assume here the use of a M1-processor from Apple (MacBook Air M1 2020). Be sure you download the right version for your architecture.
+
 ```
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-arm64.sh
 ```
@@ -163,7 +165,7 @@ conda config --set auto_activate_base false
 ### Step 2: install a virtual environment
 
 Next you should create a _virtual environment_ within which we will install the required packages for **slideToolKit** and **CellProfiler**. We created a [`yml`](https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/04-sharing-environments/index.html) which will setup a virtual environment and installs the required packages through `conda` and `pip3`. 
-You can find the `yml` here: [PATHTO]/slideToolKit/anaconda_yml/anaconda3_8_2021_05_cp413.v2.yml.
+You can find the `yml` here: `[PATHTO]/slideToolKit/anaconda_yml/anaconda3_8_2021_05_cp413.v2.yml`.
 
 Next enter the following.
 
@@ -196,13 +198,13 @@ This results in the following:
 ```
 # conda environments:
 #
-base                  *  /Users/username/anaconda3
-cp4                      /Users/username/anaconda3/envs/cp4
+base                  *  /Users/username/miniconda3
+cp4                      /Users/username/miniconda3/envs/cp4
 ```
 
 ##### Installing additional python packages
 
-The big advantage of using `anaconda` is that you can create a virtual environment that contains a specific set-up of `python` packages for a specific purpose. Just select your virtual environment `-n cp4` and the [package] you wish to install. 
+The big advantage of using `conda` is that you can create a virtual environment that contains a specific set-up of `python` packages for a specific purpose. Just select your virtual environment `-n cp4` and the [package] you wish to install. 
 
 ```
 conda install -n cp4 [package]
