@@ -1,6 +1,6 @@
 These instructions are to install **slideToolKit** and **CellProfiler** through `anaconda` on macOS Big Sur (version 11.6.[x]), and macOS Monterey (version 12.0.[x]).
 
-A very easy and straightforward method to get **slideToolKit** and **CellProfiler** to work, is by creating a virtual environment using `anaconda` for whole-slide image analyses. This will also enable other approaches, _e.g._ deeplearning.
+A very easy and straightforward method to get **slideToolKit** and **CellProfiler** to work, is by creating a virtual environment using `conda` for whole-slide image analyses. This will also enable other approaches, _e.g._ deeplearning.
 
 There are two assumptions, when using **slideToolKit** and **CellProfiler** on macOS. First, as **slideToolKit** was designed to work on bash, we expect bash to be the standard `shell`. Second, macOS doesn't come with some very useful command-line programs, therefore we expect `brew` to be installed. 
 
