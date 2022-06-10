@@ -147,7 +147,7 @@ conda env create -f conda3_8_cp413.v1.yml
 Activating (or switching between) your virtual environment(s) is easy. 
 
 ```
-source activate cp4
+conda activate cp4
 ```
 
 This modifies the `PATH` and `shell` variables to point your macOS to the specific `python` set-up you (just) installed. You'll note that the command prompt now indicates which `Conda` environment you are currently in by prepending `(cp4)`.
@@ -185,7 +185,7 @@ Don't forget to specify the virtual environment, because otherwise the package w
 To end a virtual environment session, i.e. _deactivating_ or _exiting_, is easy. This will reset the `PATH` and `shell` to the base settings of macOS. 
 
 ```
-source deactivate
+conda deactivate
 ```
 
 ##### Deleting a virtual environment
