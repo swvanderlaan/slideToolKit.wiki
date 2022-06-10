@@ -174,7 +174,7 @@ conda config --set auto_activate_base false
 ### Step 2: install a virtual environment
 
 Next you should create a _virtual environment_ within which we will install the required packages for **slideToolKit** and **CellProfiler**. We created a [`yml`](https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/04-sharing-environments/index.html) which will setup a virtual environment and installs the required packages through `conda` and `pip3`. 
-You can find the `yml` here: `[PATHTO]/slideToolKit/anaconda_yml/anaconda3_8_2021_05_cp413.v2.yml`.
+You can find the `yml` here: `[PATHTO]/slideToolKit/conda_yml/conda3_8_cp413.v1.yml`.
 
 Next enter the following.
 
