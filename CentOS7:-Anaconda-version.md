@@ -293,20 +293,37 @@ source ~/.bash_profile
 And make sure you load the new modules:
 
 ```
-module load anaconda/3-7.201903 slideToolKit
+module load anaconda/3-8.202105 slideToolKit
 ```
 
--------
-## To do
+### Step 8: test the environment
 
-- [x] add description on installation `anaconda`
-- [x] add description on how to create `anaconda` module
-- [x] add description on how to install required packages for `anaconda` and `slideToolKit`
-- [x] add description on how to create `slideToolKit` module
-- [x] update to get insync with macOS instructions
-- [x] add description on how to install `cellprofiler`
-- [x] ~update manual instructions~
+And now you should not have any problem running the following script.
 
+```
+python slideToolKitTest.py
+```
+
+This will calculate your age, just for fun. But the most important is to check whether you have the right versions of `openslide`, `opencv` and `cellprofiler` installed. These should be the following.
+
+```
+Printing the installed versions.
+* Python version:  3.8.12 | packaged by conda-forge | (default, Oct 12 2021, 21:50:38)
+[Clang 11.1.0 ]
+* OpenSlide version:  1.1.2
+* OpenSlide library version:  3.4.1
+* CellProfiler version:  4.1.3
+```
+
+--------------
+
+<sup>_Inspired by_</sup>
+
+<sup>https://www.pyimagesearch.com/2019/01/30/macos-mojave-install-tensorflow-and-keras-for-deep-learning/ <br>
+https://medium.com/swlh/how-to-setup-your-python-projects-1eb5108086b1 <br>
+https://towardsdatascience.com/how-to-successfully-install-anaconda-on-a-mac-and-actually-get-it-to-work-53ce18025f97 <br>
+https://gist.github.com/rxaviers/7360908 <br>
+https://github.com/CellProfiler/CellProfiler/wiki/Conda-Installation</sup>
 
 
 
