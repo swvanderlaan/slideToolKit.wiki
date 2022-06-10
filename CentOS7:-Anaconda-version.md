@@ -1,4 +1,4 @@
-These instructions are for CentOS7 on a high-performance computer cluster, such as the HPC at the UMC Utrecht. Any given HPC is usually managed and users do not normally have administrator rights. Therefore it is advised to install a distribution of `anaconda`. Another advantage is that using a virtual environment within an `anaconda`-installment would preserve versions of installed packages.
+These instructions are for CentOS7 on a high-performance computer cluster, such as the HPC at the UMC Utrecht. Any given HPC is usually managed and users do not normally have administrator rights. Therefore it is advised to install a distribution of `(ana)conda`. Another advantage is that using a virtual environment within an `(ana)conda`-installment would preserve versions of installed packages.
 
 ### Step 1: check what is available on the system
 Let's first check whether some packages are installed already.
@@ -7,28 +7,57 @@ Let's first check whether some packages are installed already.
 for PACK in curl cvs gcc gcc-c++ gimp git libtool openjpeg perl svn vim wget giflib-devel libjpeg-devel libtiff-devel libpng-devel freetype-devel; do echo "* checking [ "$PACK" ]...."; command -v "$PACK"; echo "---------"; echo ""; done
 ```
 
-### Step 2: installation anaconda
-We require `anaconda` to have full control on the installation of required libraries and packages for `slideToolKit`.
+### Step 2: get `conda`
+We require `conda` to have full control on the installation of required libraries and packages for `slideToolKit`, it will work with `python 3.7+`. If you want to also use this environment for deeplearning with `TensorFlow` make sure you install the `python 3.7` version of `anaconda`, `TensorFlow` is not yet optimized for newer `python` versions.
 
-If `anaconda` is available, make sure it is up-to-date.
+
+#### Step 2A: update anaconda
+
+Perhaps `conda` is already installed. Just make sure it is up-to-date.
 
 ```
 conda update -n base conda
 ```
 
-If `anaconda` is not available, you can grab a [link here](https://www.anaconda.com/products/individual#linux). Next, execute the following two lines in the root folder where you want `anaconda` to be installed, e.g. `/hpc/local/CentOS7/dhl_ec/software/`:
+#### Step 2B: installation `(ana)conda`
+
+Make sure to download the right package from the offical `miniconda`, this should be for `python 3.7`: 
+
+* [Miniconda3 X86](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86.sh)
 
 ```
-wget https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86.sh
 ```
 
+You could also install `anaconda` but be aware this is a quite bloated version with a lot of things you do not necessarily need: 
+
+- [python 3.7](https://repo.anaconda.com/archive/Anaconda3-2019.03-MacOSX-x86_64.sh), this should be `Anaconda3-2019.03-MacOSX-x86_64`.
+- [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh), this should be `Anaconda3-2021.05-MacOSX-x86_64`.
+
+
 ```
-bash Anaconda3-2021.05-Linux-x86_64.sh
+wget https://repo.anaconda.com/archive/Anaconda3-2019.03-MacOSX-x86_64.sh
+```
+
+
+Next execute the following code.
+
+```
+bash Miniconda3-latest-MacOSX-x86.sh
+```
+
+Or if you chose Anaconda3:
+
+```
+bash Anaconda3-2019.03-MacOSX-x86_64.sh
 ```
 
 And follow the instructions. 
 
-If you don't want conda to be loaded on startup, you can execute the following command.
+
+#### Step 2C: wrap-up installation
+
+If you don't want `conda` to be loaded on startup, you can execute the following command.
 
 ```
 conda config --set auto_activate_base false
@@ -40,7 +69,7 @@ And don't forget to cleanup afterwards.
 rm -v Anaconda3-2021.05-Linux-x86_64.sh
 ```
 
-### Step 4: make a module for anaconda
+### Step 3: make a module for anaconda
 
 You can create a [`modulefile`](https://lmod.readthedocs.io/en/latest/015_writing_modules.html) to make loading this particular `anaconda` installment easy and fun.
 
@@ -48,14 +77,14 @@ Create a text file with the following contents.
 
 ```
 help(
-[[ anaconda(version 3-8.202105) Anaconda, containing CellProfiler 4.1.3
+[[ anaconda(version 3-7.201903) Anaconda, containing CellProfiler 4.1.3
 ]])
 
-whatis("anaconda(version 3-8.202105) Anaconda, containing CellProfiler 4.1.3")
+whatis("anaconda(version 3-7.201903) Anaconda, containing CellProfiler 4.1.3")
 
-local version = "3-8.202105"
+local version = "3-7.201903"
 
-local base = "/hpc/local/$MY_DISTRO/$MY_GROUP/software/Anaconda3_2021_05"
+local base = "/hpc/local/$MY_DISTRO/$MY_GROUP/software/Anaconda3_2019_05"
 
 conflict("anaconda")
 
@@ -75,51 +104,122 @@ source $HOME/.bash_profile
 You can now load your fresh `anaconda` installation:
 
 ```
-module load anaconda/3-8.202105
+module load anaconda/3-7.201903
 ```
 
+### Step 4: installation slideToolkit
+Download and install the latest version of the [`slideToolKit`](https://github.com/swvanderlaan/slideToolKit) from `GitHub`. First create and go to the git directory, then download the slideToolkit.
 
-### Step 5: installation required packages
-
-
-```
-conda install -c anaconda automake cmake enum34 requests libtiff libpng freetype zlib numpy scipy cython 
-```
-
+`/hpc/local/CentOS7/dhl_ec`: this is the folder where you are supposed to install software on your system.
 
 ```
-conda install -c c4aarch64 autoconf
-```
-
-
-```
-conda install -c conda-forge zbar openjpeg giflib libjpeg-turbo wmctrl parallel pylibdmtx imagemagick matplotlib gtk3 
-```
-
-
-```
-conda install -c bioconda bftools java-jdk
-```
-
-
-### Step 6: installation slideToolkit
-Download and install the latest version of the slideToolkit from github. First create and go to the git directory, then download the slideToolkit.
-
-```
-mkdir -p ~/git/ && cd ~/git
+mkdir -p /hpc/local/CentOS7/dhl_ec/ && cd /hpc/local/CentOS7/dhl_ec
 ```
 ```
-if [ -d ~/git/slideToolkit/.git ]; then \
-		cd ~/git/slideToolkit && git pull; \
+if [ -d /hpc/local/CentOS7/dhl_ec/slideToolKit/.git ]; then \
+		cd /hpc/local/CentOS7/dhl_ec/slideToolKit && git pull; \
 	else \
-		cd ~/git/ && git clone https://github.com/swvanderlaan/slideToolKit.git; \
+		cd /hpc/local/CentOS7/dhl_ec/ && git clone https://github.com/swvanderlaan/slideToolKit.git; \
 	fi
 ```
 
 Add symbolic links in `~/bin/`. Now the slideToolkit will be availabe in your PATH. Adding the slideToolkit tools to your PATH makes it easier to acces the slideToolkit commands.
 
 ```
-mkdir -p ~/bin/ && ln -s -f -v ~/git/slideToolkit/slide* ~/bin/
+mkdir -p ~/bin/ && ln -s -f -v /hpc/local/CentOS7/dhl_ec/slideToolKit/slide* ~/bin/
+```
+
+### Step 5: install a virtual environment
+
+Next you should create a _virtual environment_ within which we will install the required packages for **slideToolKit** and **CellProfiler**. We created a [`yml`](https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/04-sharing-environments/index.html) which will setup a virtual environment and installs the required packages through `conda` and `pip3`. 
+You can find the `yml` here: `[PATHTO]/slideToolKit/conda_yml/conda3_8_cp413.v1.yml`.
+
+Next enter the following.
+
+```
+conda env create -f conda3_8_cp413.v1.yml
+```
+
+#### Controlling the virtual environment
+
+##### Activating
+
+Activating (or switching between) your virtual environment(s) is easy. 
+
+```
+source activate cp4
+```
+
+This modifies the `PATH` and `shell` variables to point your macOS to the specific `python` set-up you (just) installed. You'll note that the command prompt now indicates which `Conda` environment you are currently in by prepending `(cp4)`.
+
+##### Listing available environments
+
+You can also list the available environments. I tend to forget what I installed, so it comes in handy for me :see_no_evil:.
+
+```
+conda env list
+```
+
+This results in the following for example:
+
+```
+# conda environments:
+#
+base                  *  /Users/username/miniconda3
+cp4                      /Users/username/miniconda3/envs/cp4
+```
+
+##### Installing additional python packages
+
+The big advantage of using `conda` is that you can create a virtual environment that contains a specific set-up of `python` packages for a specific purpose. Just select your virtual environment `-n cp4` and the [package] you wish to install. 
+
+```
+conda install -n cp4 [package]
+```
+
+Don't forget to specify the virtual environment, because otherwise the package will be installed in the root `python` installation.
+
+
+##### Deactivating/exiting the virtual environment
+
+To end a virtual environment session, i.e. _deactivating_ or _exiting_, is easy. This will reset the `PATH` and `shell` to the base settings of macOS. 
+
+```
+source deactivate
+```
+
+##### Deleting a virtual environment
+
+You may want to delete a specific `conda` environment. You can do this by entering the following.
+
+```
+conda remove -n cp4 -all
+```
+
+##### Other useful commands
+
+List all the `conda` environments available:
+
+```
+conda info --envs
+```
+
+Create new environment named as `envname`.
+
+```
+conda create --name envname
+```
+
+Remove environment and its dependencies.
+
+```
+conda remove --name envname --all
+```
+
+Clone an existing environment.
+
+```
+conda create --name clone_envname --clone envname
 ```
 
 
@@ -183,14 +283,6 @@ module load slideToolKit/version1.0
 ```
 
 
-### Step 8: installation CellProfiler
-
-Follow these instructions to install [CellProfiler](https://github.com/CellProfiler/CellProfiler/wiki/Source-installation-(Linux)).
-
-[instructions forthcoming]
-
-
-
 ## Cleanup, restart & you're done!
 Source your `bash_profile`.
 
@@ -201,7 +293,7 @@ source ~/.bash_profile
 And make sure you load the new modules:
 
 ```
-module load anaconda/3-8.202105 slideToolKit
+module load anaconda/3-7.201903 slideToolKit
 ```
 
 -------
@@ -211,9 +303,9 @@ module load anaconda/3-8.202105 slideToolKit
 - [x] add description on how to create `anaconda` module
 - [x] add description on how to install required packages for `anaconda` and `slideToolKit`
 - [x] add description on how to create `slideToolKit` module
-- [ ] update to get insync with macOS instructions
-- [ ] add description on how to install `cellprofiler`
-- [ ] update manual instructions
+- [x] update to get insync with macOS instructions
+- [x] add description on how to install `cellprofiler`
+- [x] ~update manual instructions~
 
 
 
