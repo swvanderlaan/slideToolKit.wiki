@@ -31,12 +31,12 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86.sh
 
 You could also install `anaconda` but be aware this is a quite bloated version with a lot of things you do not necessarily need: 
 
-- [python 3.7](https://repo.anaconda.com/archive/Anaconda3-2019.03-MacOSX-x86_64.sh), this should be `Anaconda3-2019.03-MacOSX-x86_64`.
+- [python 3.7](https://repo.anaconda.com/archive/Anaconda3-2020.11-Linux-x86_64.sh), this should be `Anaconda3-2020.11-MacOSX-x86_64`.
 - [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh), this should be `Anaconda3-2021.05-MacOSX-x86_64`.
 
 
 ```
-wget https://repo.anaconda.com/archive/Anaconda3-2019.03-MacOSX-x86_64.sh
+wget https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh
 ```
 
 
@@ -49,7 +49,7 @@ bash Miniconda3-latest-MacOSX-x86.sh
 Or if you chose Anaconda3:
 
 ```
-bash Anaconda3-2019.03-MacOSX-x86_64.sh
+bash Anaconda3-2021.05-MacOSX-x86_64.sh
 ```
 
 And follow the instructions. 
@@ -77,14 +77,14 @@ Create a text file with the following contents.
 
 ```
 help(
-[[ anaconda(version 3-7.201903) Anaconda, containing CellProfiler 4.1.3
+[[ anaconda(version 3-8.202105) Anaconda, containing CellProfiler 4.1.3
 ]])
 
-whatis("anaconda(version 3-7.201903) Anaconda, containing CellProfiler 4.1.3")
+whatis("anaconda(version 3-8.202105) Anaconda, containing CellProfiler 4.1.3")
 
-local version = "3-7.201903"
+local version = "3-8.202105"
 
-local base = "/hpc/local/$MY_DISTRO/$MY_GROUP/software/Anaconda3_2019_05"
+local base = "/hpc/local/$MY_DISTRO/$MY_GROUP/software/Anaconda3_2021_05"
 
 conflict("anaconda")
 
@@ -104,7 +104,7 @@ source $HOME/.bash_profile
 You can now load your fresh `anaconda` installation:
 
 ```
-module load anaconda/3-7.201903
+module load anaconda/3-8.202105
 ```
 
 ### Step 4: installation slideToolkit
