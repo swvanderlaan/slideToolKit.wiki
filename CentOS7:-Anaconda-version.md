@@ -115,12 +115,13 @@ mkdir -p ~/bin/ && ln -s -f -v /hpc/local/CentOS7/software/dhl_ec/slideToolKit/s
 ### Step 5: install a virtual environment
 
 Next you should create a _virtual environment_ within which we will install the required packages for **slideToolKit** and **CellProfiler**. We created a [`yml`](https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/04-sharing-environments/index.html) which will setup a virtual environment and installs the required packages through `conda` and `pip3`. 
-You can find the `yml` here: `[PATHTO]/slideToolKit/conda_yml/conda3_8_cp413.v1.yml`.
+You can find the `yml` here: `[PATHTO]/slideToolKit/conda_yml/anaconda3_8_2021_05_cp413.v2.yml`.
 
 Next enter the following.
 
 ```
-conda env create -f conda3_8_cp413.v1.yml
+conda env create -f anaconda3_8_2021_05_cp413.v2.yml
+
 ```
 
 #### Controlling the virtual environment
