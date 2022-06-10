@@ -170,8 +170,29 @@ If you don't want conda to be loaded on startup, you can execute the following c
 conda config --set auto_activate_base false
 ```
 
+### Step 2: installation slideToolkit
+Download and install the latest version of the [`slideToolKit`](https://github.com/swvanderlaan/slideToolKit) from `GitHub`. First create and go to the git directory, then download the slideToolkit.
 
-### Step 2: install a virtual environment
+`~/git`: this is the folder where you are supposed to install software on your system.
+
+```
+mkdir -p ~/git/ && cd ~/git
+```
+```
+if [ -d ~/git/.git ]; then \
+		cd ~/git/slideToolKit && git pull; \
+	else \
+		cd ~/git/ && git clone https://github.com/swvanderlaan/slideToolKit.git; \
+	fi
+```
+
+Add symbolic links in `~/bin/`. Now the slideToolkit will be availabe in your PATH. Adding the slideToolkit tools to your PATH makes it easier to acces the slideToolkit commands.
+
+```
+mkdir -p ~/bin/ && ln -s -f -v ~/git/slideToolKit/slide* ~/bin/
+```
+
+### Step 3: install a virtual environment
 
 Next you should create a _virtual environment_ within which we will install the required packages for **slideToolKit** and **CellProfiler**. We created a [`yml`](https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/04-sharing-environments/index.html) which will setup a virtual environment and installs the required packages through `conda` and `pip3`. 
 You can find the `yml` here: `[PATHTO]/slideToolKit/conda_yml/conda3_8_cp413.v1.yml`.
@@ -189,7 +210,7 @@ conda env create -f conda3_8_cp413.v1.yml
 Activating (or switching between) your virtual environment(s) is easy. 
 
 ```
-source activate cp4
+conda activate cp4
 ```
 
 This modifies the `PATH` and `shell` variables to point your macOS to the specific `python` set-up you (just) installed. You'll note that the command prompt now indicates which `Conda` environment you are currently in by prepending `(cp4)`.
@@ -227,7 +248,7 @@ Don't forget to specify the virtual environment, because otherwise the package w
 To end a virtual environment session, i.e. _deactivating_ or _exiting_, is easy. This will reset the `PATH` and `shell` to the base settings of macOS. 
 
 ```
-source deactivate
+conda deactivate
 ```
 
 ##### Deleting a virtual environment
@@ -264,7 +285,7 @@ Clone an existing environment.
 conda create --name clone_envname --clone envname
 ```
 
-### Step 3: test the environment
+### Step 4: test the environment
 
 And now you should not have any problem running the following script.
 
