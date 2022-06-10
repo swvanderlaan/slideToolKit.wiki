@@ -1,4 +1,4 @@
-These instructions are for CentOS7 on a high-performance computer cluster, such as the HPC at the UMC Utrecht. Any given HPC is usually managed and users do not normally have administrator rights. Therefore it is advised to install a distribution of `(ana)conda`. Another advantage is that using a virtual environment within an `(ana)conda`-installment would preserve versions of installed packages.
+These instructions are for CentOS7 on a high-performance computer cluster, such as the HPC at the UMC Utrecht. Any given HPC is usually managed and users do not normally have administrator rights. Therefore it is advised to install a distribution of `anaconda`. Another advantage is that using a virtual environment within an `anaconda`-installment would preserve versions of installed packages.
 
 ### Step 1: check what is available on the system
 Let's first check whether some packages are installed already.
@@ -19,34 +19,17 @@ Perhaps `conda` is already installed. Just make sure it is up-to-date.
 conda update -n base conda
 ```
 
-#### Step 2B: installation `(ana)conda`
+#### Step 2B: installation `anaconda`
 
-Make sure to download the right package from the offical `miniconda`, this should be for `python 3.7`: 
-
-* [Miniconda3 X86](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86.sh)
-
-```
-wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86.sh
-```
-
-You could also install `anaconda` but be aware this is a quite bloated version with a lot of things you do not necessarily need: 
-
-- [python 3.7](https://repo.anaconda.com/archive/Anaconda3-2020.11-Linux-x86_64.sh), this should be `Anaconda3-2020.11-MacOSX-x86_64`.
-- [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh), this should be `Anaconda3-2021.05-MacOSX-x86_64`.
+You should install `anaconda`. We prefer [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh), this should be `Anaconda3-2021.05-MacOSX-x86_64`.
 
 
 ```
 wget https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh
 ```
 
-
 Next execute the following code.
 
-```
-bash Miniconda3-latest-MacOSX-x86.sh
-```
-
-Or if you chose Anaconda3:
 
 ```
 bash Anaconda3-2021.05-MacOSX-x86_64.sh
@@ -165,8 +148,8 @@ This results in the following for example:
 ```
 # conda environments:
 #
-base                  *  /Users/username/miniconda3
-cp4                      /Users/username/miniconda3/envs/cp4
+base                  *  /hpc/local/CentOS7/dhl_ec/software/Anaconda3_2021_05/
+cp4                      /hpc/local/CentOS7/dhl_ec/software/Anaconda3_2021_05/envs/cp4
 ```
 
 ##### Installing additional python packages
@@ -223,7 +206,7 @@ conda create --name clone_envname --clone envname
 ```
 
 
-### Step 7: make a module for slideToolKit
+### Step 6: make a module for slideToolKit
 
 Let's create a `modulefile` to make loading `slideToolKit` easy and fun.
 
@@ -296,7 +279,7 @@ And make sure you load the new modules:
 module load anaconda/3-8.202105 slideToolKit
 ```
 
-### Step 8: test the environment
+### Step 7: test the environment
 
 And now you should not have any problem running the following script.
 
