@@ -96,20 +96,20 @@ Download and install the latest version of the [`slideToolKit`](https://github.c
 `/hpc/local/CentOS7/dhl_ec`: this is the folder where you are supposed to install software on your system.
 
 ```
-mkdir -p /hpc/local/CentOS7/dhl_ec/ && cd /hpc/local/CentOS7/dhl_ec
+mkdir -p /hpc/local/CentOS7/software/dhl_ec/ && cd /hpc/local/CentOS7/software/dhl_ec
 ```
 ```
-if [ -d /hpc/local/CentOS7/dhl_ec/slideToolKit/.git ]; then \
-		cd /hpc/local/CentOS7/dhl_ec/slideToolKit && git pull; \
+if [ -d /hpc/local/CentOS7/software/dhl_ec/slideToolKit/.git ]; then \
+		cd /hpc/local/CentOS7/software/dhl_ec/slideToolKit && git pull; \
 	else \
-		cd /hpc/local/CentOS7/dhl_ec/ && git clone https://github.com/swvanderlaan/slideToolKit.git; \
+		cd /hpc/local/CentOS7/software/dhl_ec/ && git clone https://github.com/swvanderlaan/slideToolKit.git; \
 	fi
 ```
 
 Add symbolic links in `~/bin/`. Now the slideToolkit will be availabe in your PATH. Adding the slideToolkit tools to your PATH makes it easier to acces the slideToolkit commands.
 
 ```
-mkdir -p ~/bin/ && ln -s -f -v /hpc/local/CentOS7/dhl_ec/slideToolKit/slide* ~/bin/
+mkdir -p ~/bin/ && ln -s -f -v /hpc/local/CentOS7/software/dhl_ec/slideToolKit/slide* ~/bin/
 ```
 
 ### Step 5: install a virtual environment
