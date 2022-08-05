@@ -107,7 +107,7 @@ If you have one of these versions already installed you can skip this step.
 
 Make sure to download the right package from the offical `miniconda`, this should be for `python 3.7`: 
 
-* [Miniconda3 X86](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86.sh)
+* [Miniconda3 X86](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh)
 * [Miniconda3 arm64](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-arm64.sh)
 
 > Note: one other thing, we assume here the use of a M1-processor from Apple (MacBook Air M1 2020) _with_ Rosetta 2. Be sure you download the right version for your architecture.
@@ -120,7 +120,7 @@ You could also install `anaconda` but be aware this is a quite bloated version w
 
 Intel or M1-version _with_ Rosetta 2
 ```
-wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86.sh
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
 ```
 
 M1-version
