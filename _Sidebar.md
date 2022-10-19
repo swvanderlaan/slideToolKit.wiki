@@ -30,7 +30,7 @@
 ## Installation
 ### macOSX
 #### [Conda version (default/preferred)](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Conda-version)
-#### [Homebrew version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS-and-OS-X-10.9-:-Homebrew-version)
+#### [Homebrew version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Homebrew-version)
 ### CentOS7
 #### [Anaconda version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-anaconda-version)
 #### [Administrator version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version)
@@ -40,3 +40,4 @@
 ### [Requirements](https://github.com/swvanderlaan/slideToolKit/wiki/Requirements)
 ## [FAQs](https://github.com/swvanderlaan/slideToolKit/wiki/FAQs)
 ## [Issues](https://github.com/swvanderlaan/slideToolKit/wiki/Issues)
+### [Conda vs brew](https://github.com/swvanderlaan/slideToolKit/wiki/Keep-conda-from-constricting-your-brew-installs)
