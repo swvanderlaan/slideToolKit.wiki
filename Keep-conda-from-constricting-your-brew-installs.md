@@ -1,4 +1,4 @@
-Now that you have `anaconda` in combination with `brew` you will get the below message if you run `brew doctor`. 
+Now that you have `conda` in combination with `brew` you will get the below message if you run `brew doctor`. 
 
 ```
 brew doctor
