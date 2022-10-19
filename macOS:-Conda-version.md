@@ -1,8 +1,8 @@
-These instructions are to install **slideToolKit** and **CellProfiler** through `anaconda` on macOS Big Sur (version 11.6.[x]), and macOS Monterey (version 12.0.[x]).
+These instructions are to install **slideToolKit** and **CellProfiler** through `conda` on macOS Big Sur (version 11.6.[x]), macOS Monterey (version 12.0.[x]), and macOS Ventura (version 13.0.[x]).
 
 A very easy and straightforward method to get **slideToolKit** and **CellProfiler** to work, is by creating a virtual environment using `conda` for whole-slide image analyses. This will also enable other approaches, _e.g._ deeplearning.
 
-There are two assumptions, when using **slideToolKit** and **CellProfiler** on macOS. First, as **slideToolKit** was designed to work on bash, we expect bash to be the standard `shell`. Second, macOS doesn't come with some very useful command-line programs, therefore we expect `brew` to be installed. 
+There are two assumptions, when using **slideToolKit** and **CellProfiler** on macOS. First, as **slideToolKit** was designed to work on bash, we expect bash to be the standard `shell`. Second, macOS doesn't come with some very useful command-line programs, therefore we expect `brew` to be installed to enable installation of some of these programs. 
 
 Please review the first chapter, **Setting up**, before going through the the second chapter.
 
@@ -30,7 +30,7 @@ Make sure you close your Terminal to have the command take effect.
 
 ### Step 2: make some directories
 
-Before you start, open a Terminal (or iTerm2) on your macOS. If you have it open make sure to go to the home directory. The following command will take you there (`cd` means _change directory_). 
+Before you start, open a Terminal on your macOS. If you have it open make sure to go to the home directory. The following command will take you there (`cd` means _change directory_). 
 
 ```
 cd $HOME
@@ -81,7 +81,11 @@ Some packages for _deep learning_ with `python` and `r` on macOS.
 
 ```
 brew install cmake pkg-config wget
+```
+```
 brew install jpeg libpng libtiff openexr
+```
+```
 brew install eigen tbb hdf5
 ```
 
@@ -97,26 +101,45 @@ Some packages to use with [`CellProfiler`](https://cellprofiler.org) and [`slide
 brew install libharu imagemagick lzo opencv openslide libsvg
 ```
 
+It is useful to also install [R](https://www.r-project.org) and [RStudio](https://www.rstudio.com) to analyse results obtained through the **slideToolKit** method. 
+
+You can either install `r` with its GUI or the `brew`-version that omits the GUI.
+
+
+_with_ GUI
+```
+brew cask install r
+```
+
+_without_ GUI
+```
+brew install r
+```
+
+Now, you can install `rstudio`.
+
+```
+brew cask install rstudio
+```
+
+
 ## Chapter 2: get `conda`
 
 ### Step 1a: install `conda`
 
-We require `conda` to have full control on the installation of required libraries and packages for `slideToolKit`, it will work with `python 3.7+`. If you want to also use this environment for deeplearning with `TensorFlow` make sure you install the `python 3.7` version of `anaconda`, `TensorFlow` is not yet optimized for newer `python` versions.
+We require `conda` to have full control on the installation of required libraries and packages for `slideToolKit`, it will work with `python 3.7+`. 
+
+> Note: If you want to also use this environment for deeplearning with `TensorFlow` make sure you install the `python 3.7` version of `conda`, `TensorFlow` is not yet optimized for newer `python` versions.
 
 If you have one of these versions already installed you can skip this step.
 
-Make sure to download the right package from the offical `miniconda`, this should be for `python 3.7`: 
+#### Installation of `miniconda`
+We are using `miniconda`. Make sure to download the right package from the offical `miniconda`-website, this should be for `python 3.7`: 
 
 * [Miniconda3 X86](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh)
 * [Miniconda3 arm64](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-arm64.sh)
 
-> Note: one other thing, we assume here the use of a M1-processor from Apple (MacBook Air M1 2020) _with_ Rosetta 2. Be sure you download the right version for your architecture.
-
-You could also install `anaconda` but be aware this is a quite bloated version with a lot of things you do not necessarily need: 
-
-- [python 3.7](https://repo.anaconda.com/archive/Anaconda3-2019.03-MacOSX-x86_64.sh), this should be `Anaconda3-2019.03-MacOSX-x86_64`.
-- [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh), this should be `Anaconda3-2021.05-MacOSX-x86_64`.
-
+> Note: one other thing, we assume here the use of a M1-processor from Apple (MacBook Air M1 2020) _with_ Rosetta 2. Be sure you download the right version for your architecture. So far, installation with the arm-version has caused issues with `miniconda` and the required packages. My advise is - for now - to use the X86 version.
 
 Intel or M1-version _with_ Rosetta 2
 ```
@@ -137,7 +160,13 @@ Next execute the following code.
 bash ~/Downloads/Miniconda3-latest-MacOSX-arm64.sh
 ```
 
-Or if you chose Anaconda3:
+#### Installation of `anaconda `
+You could also install `anaconda` but be aware this is a quite bloated version with a lot of things you do not necessarily need: 
+
+- [python 3.7](https://repo.anaconda.com/archive/Anaconda3-2019.03-MacOSX-x86_64.sh), this should be `Anaconda3-2019.03-MacOSX-x86_64`.
+- [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh), this should be `Anaconda3-2021.05-MacOSX-x86_64`.
+
+In this case execute the following code.
 
 ```
 bash ~/Downloads/Anaconda3-2019.03-MacOSX-x86_64.sh
@@ -155,11 +184,22 @@ conda update -n base conda
 
 And follow the instructions. 
 
-And don't forget to cleanup afterwards.
+
+### Step 1c: cleanup
+
+It's good practice to cleanup afterwards.
 
 ```
-rm -v Miniconda3-latest-MacOSX-arm64
+rm -v ~/Downloads/Miniconda3-latest-MacOSX-arm64.sh
 ```
+
+Or: 
+
+```
+rm -v ~/Downloads/Anaconda3-2019.03-MacOSX-x86_64.sh
+```
+
+#### Installation issues with `brew`
 
 It could be that `conda` is constricting your `brew` installs, you can prevent this using [these instructions](https://github.com/swvanderlaan/slideToolKit/wiki/Keep-anaconda-from-constricting-your-brew-installs).
 
@@ -178,6 +218,7 @@ Download and install the latest version of the [`slideToolKit`](https://github.c
 ```
 mkdir -p ~/git/ && cd ~/git
 ```
+
 ```
 if [ -d ~/git/.git ]; then \
 		cd ~/git/slideToolKit && git pull; \
@@ -312,6 +353,7 @@ Printing the installed versions.
 https://medium.com/swlh/how-to-setup-your-python-projects-1eb5108086b1 <br>
 https://towardsdatascience.com/how-to-successfully-install-anaconda-on-a-mac-and-actually-get-it-to-work-53ce18025f97 <br>
 https://gist.github.com/rxaviers/7360908 <br>
-https://github.com/CellProfiler/CellProfiler/wiki/Conda-Installation</sup>
+https://github.com/CellProfiler/CellProfiler/wiki/Conda-Installation <br>
+https://dani.gg/en/blog/install-r-and-rstudio-with-homebrew-on-macos/</sup>
 
 
