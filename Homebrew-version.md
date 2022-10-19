@@ -1,9 +1,16 @@
-We have tested **slideToolKit** on OS X Mountain Lion+ (version 10.8.[x]+), macOS Sierra (version 10.12.[x]), macOS High Sierra (version 10.13.[x]), macOS Mojave (version 10.14.[x]), macOS Catalina (version 10.15.[x]), macOS Big Sur (version 11.6.[x]), and macOS Monterey (version 12.0.[x]).
+Originally, we designed and tested **slideToolKit** on OS X/macOS in combination with _solely_ [`brew`](https://brew.sh). These instructions are designed for this scenario and should work. Please tell us if you run into problems, it is likely we can help you out - we have done this before. ;)
 
-Please tell us if you run into problems, it is likely we can help you out - we have done this before. ;)
+These OS X/macOS versions have been used and tested, and should work:
+* OS X Snow Leopard (version 10.6.[x])
+* OS X Lion (version 10.7.[x])
+* OS X Mountain Lion (version 10.8.[x])
+* macOS Sierra (version 10.12.[x])
+* macOS High Sierra (version 10.13.[x])
+* macOS Mojave (version 10.14.[x])
+* macOS Catalina (version 10.15.[x])
 
 
-#### Step 1 - Update and prepare.
+### Step 1 - Update and prepare.
 The system must be up-to-date. Go to the Apple menu on the top left, click "Software Update...", and click the "Update all" button. If the system asks you if you want to turn on automatic updates, select 'Turn on'. Restart your system if needed.
 
 Binairies are executed from your local `bin` folder. By default this folder does not exists and is not present in your PATH. Create your `~/bin` and add it to your PATH if needed.
@@ -17,12 +24,12 @@ if ! [[ "$PATH" =~ (:$HOME/bin:|:~/bin:) ]] ; then \
 
 Now we are up to date, and ready to continue the installation.
 
-#### Step 2 - Install XQuartz, a version of the X.Org X Window System that runs on OS X.
+### Step 2 - Install XQuartz, a version of the X.Org X Window System that runs on OS X.
 XQuartz is needed. Go to [xquartz.macosforge.org](http://xquartz.macosforge.org), download and install the latest stable version of XQuartz. You can find it under "Quick Download".
 
 On the end of the installation you are asked to log out and log back in, and of course you comply.
 
-#### Step 3 - Install brew 🍺, the missing package manager for OS X.
+### Step 3 - Install brew 🍺, the missing package manager for OS X.
 We install [brew](http://brew.sh) using the following one-liner. You need administrator rights for the installation. No characters will appear on the screen when you type in your password.
 
 ```
@@ -45,14 +52,14 @@ brew update && brew upgrade
 
 From now on, we asume your `brew` package manager is good to go.
 
-#### Step 4 - Install required libraries and packages using brew 🍺.
+### Step 4 - Install required libraries and packages using brew 🍺.
 We install most packages using brew.
 
 ```
 brew install automake wget jpeg libpng libtiff parallel openslide wmctrl zbar
 ```
 
-#### Step 5 - Install `ImageMagick`.
+### Step 5 - Install `ImageMagick`.
 First, we will uninstall *all* previous installations of `ImageMagick`, before we build it from source. 
 
 ```
@@ -82,7 +89,7 @@ convert "${S}[${LAYER}]" \( "${M}" -fuzz 99% -transparent white -scale ${dimensi
 
 For reference check [this link](https://imagemagick.org/script/porting.php).
 
-#### Step 6 - Install the bioformat tools.
+### Step 6 - Install the bioformat tools.
 Install the latest version of BioFormats, including `bfconvert`.
 
 ```
@@ -108,7 +115,7 @@ mkdir -p ~/bin/ && \
 	ln -s -f -v ~/usr/bftools/xmlvalid ~/bin/
 ```
 
-#### Step 7 - Install datamatrix barcode libraries.
+### Step 7 - Install datamatrix barcode libraries.
 Install the latest version of `libdmtx`, including `dmtxread`. First we install the libraries:
 
 ```
@@ -123,7 +130,7 @@ brew install dmtx-utils
 
 The dmtx and libdmtx binairies are installed in `/usr/local/bin`. This is the folder `brew` uses for its installations and should already be in your PATH.
 
-#### Step 8 - Install slideToolkit.
+### Step 8 - Install slideToolKit.
 Download and install the latest version of the **slideNormalize** from GitHub. First create and go to the git directory, then download the **slideToolKit**.
 
 ```
@@ -162,13 +169,13 @@ mkdir -p ~/bin/ && \
  
 ```
 
-#### Step 9 - Instal NDPITools
+### Step 9 - Instal NDPITools
 
 Some pathology scanners produce proprietary `NDPI`-files. These are almost similar to `TIF`, but with some differences. To be able to run _slideToolKit_ and _CellProfiler_ we need to install a small package `NDPITools` to convert `NDPI`-files to `TIF`. 
 
 Simply go to the [NDPITools website](https://www.imnc.in2p3.fr/pagesperso/deroulers/software/ndpitools/) and following the instructions for macOS.
 
-#### Step 10 - Install CellProfiler, we prefer version 2.2.0.
+### Step 10 - Install CellProfiler, we prefer version 2.2.0.
 Install `CellProfiler version 2.2.0` following instructions on their [website](http://cellprofiler.org/download.shtml). Using the downloaded installer, CellProfiler will be installed in the default location (/Applications/CellProfiler).
 
 To make the CellProfiler command line interface (CLI) available, we create a `cellprofiler` script in your `~/bin` folder. This scripts links to CellProfiler installed in your /Applications folder.
@@ -179,7 +186,7 @@ printf '#!/bin/bash\n# run cellprofiler from CLI\n/Applications/CellProfiler.app
 
 ```
 
-##### Alternative versions of CellProfiler
+#### Alternative versions of CellProfiler
 We prefer version 2.2.0 because this version works best on our _high-performance computing cluster_. That said: one could easily install the latest version by simply changing the version number of CellProfiler in the command above, if needed. For example:
 
 ```
@@ -192,5 +199,5 @@ _Note: an alternative installation instruction for CellProfiler could be found [
 
 > Disclaimer: we have not fully tested our workflow and slideToolKit with newer versions of CellProfiler. Presumably `pipelines` need to be edited to fit the new version.
 
-#### Step 11 - Reboot.
+### Step 11 - Reboot.
 Reboot your system and you're done.
