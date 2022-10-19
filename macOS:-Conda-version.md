@@ -108,7 +108,7 @@ You can either install `r` with its GUI or the `brew`-version that omits the GUI
 
 _with_ GUI
 ```
-brew cask install r
+brew install --cask r
 ```
 
 _without_ GUI
@@ -119,7 +119,7 @@ brew install r
 Now, you can install `rstudio`.
 
 ```
-brew cask install rstudio
+brew install --cask rstudio
 ```
 
 
