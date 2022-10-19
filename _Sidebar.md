@@ -1,6 +1,5 @@
 ## Overview
 [Welcome to slideToolKit](https://github.com/swvanderlaan/slideToolKit/wiki)
-## Quickstart
 ## Manual
 ### [Introduction](https://github.com/swvanderlaan/slideToolKit/wiki/Introduction)
 ### [General instructions](https://github.com/swvanderlaan/slideToolKit/wiki/General-instructions)
