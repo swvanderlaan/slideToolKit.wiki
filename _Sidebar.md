@@ -40,4 +40,3 @@
 ### [Requirements](https://github.com/swvanderlaan/slideToolKit/wiki/Requirements)
 ## [FAQs](https://github.com/swvanderlaan/slideToolKit/wiki/FAQs)
 ## [Issues](https://github.com/swvanderlaan/slideToolKit/wiki/Issues)
-### [Conda vs brew](https://github.com/swvanderlaan/slideToolKit/wiki/Keep-anaconda-from-constricting-your-brew-installs)
