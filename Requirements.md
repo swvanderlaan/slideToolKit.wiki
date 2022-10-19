@@ -2,7 +2,7 @@
 
 **slideToolKit** is developed for any *NIX based operating system. We tested the **slideToolKit** on a MacMini (2GHz i7 and 16 GB RAM) running OS X - Mavericks 10.9, and the same machine running Linux - Ubuntu 12.04. We also tested the **slideToolKit** on a high-performance cluster (HPC) running Linux - CentOS 6.5 (8x Intel(R) Xeon(R) CPU E5-2630 0 @ 2.30GHz, 38x Intel(R) Xeon(R) CPU E5-2640 0 @ 2.50GHz, 11x Intel(R) Xeon(R) CPU E5-2630 v2 @ 2.60GHz, all with 12 cores and 128 GB RAM per node). 
 
-Nowadays we run **slideToolKit** on macOS Monterey (version 12.0.[x]) on a MacBook Air (M1, 2020) or CentOS7 on the HPC.
+Nowadays we run **slideToolKit** on macOS Ventura (version 13.0.[x]) on a MacBook Air (M1, 2020) or CentOS7 on the HPC.
 
 ### Windows
 
@@ -36,8 +36,8 @@ The programs and libraries you need to run the slideToolkit:
 ### Installation instructions:
 Installation instructions for macOS, OS X and Linux can be found in this wiki. *We are working on updates for `macOS: Anaconda version`!*
 
-- **OS X** (10.[8/9/10/11.[x] - Mountain Lion/Mavericks/Yosemite/El Capitan/Sierra/High Sierra). These are largely updated for using [`Homebrew`](https://github.com/swvanderlaan/slideToolKit/wiki/macOS-and-OS-X-10.9-:-Homebrew-version), and note that these are mostly applicable to Ubuntu or CentOS6.6+ too.
-- **macOS**. These are updated for [`Homebrew`](https://github.com/swvanderlaan/slideToolKit/wiki/macOS-and-OS-X-10.9-:-Homebrew-version) and a work-in-progress for [`anaconda`](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Anaconda-version).
+- **OS X** (10.[6/78/9/10/11.[x] - Snow Leopard/Lion/Mountain Lion/Mavericks/Yosemite/El Capitan/Sierra/High Sierra). These are largely updated for using [`Homebrew`](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Homebrew-version), and note that these are mostly applicable to Ubuntu or CentOS6.6+ too.
+- **macOS**. These are updated for [`Homebrew`](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Homebrew-version) and a work-in-progress for [`anaconda`](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-conda-version).
 - **CentOS7**. These are largely updated for [administrators](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version) and [anaconda](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-anaconda-version).
 - **Ubuntu**. These still exist for legacy purposes for [16.04](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-16.04-LTS) and [12.04](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-12.04), and are not completely up-to-date (CellProfiler instructions are incomplete for Ubuntu 12.04).
 - *We have not planned to create installation instructions for Microsoft Windows. Try to run CentOS 6.6+ within [VirtualBox](https://www.virtualbox.org) instead.*
