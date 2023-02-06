@@ -21,18 +21,18 @@ conda update -n base conda
 
 #### Step 2B: installation `anaconda`
 
-You should install `anaconda`. We prefer [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh), this should be `Anaconda3-2021.05-MacOSX-x86_64`.
+You should install `anaconda`. We prefer [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh), this should be `Anaconda3-2021.05-Linux-x86_64`.
 
 
 ```
-wget https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh
+wget https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh
 ```
 
 Next execute the following code.
 
 
 ```
-bash Anaconda3-2021.05-MacOSX-x86_64.sh
+bash Anaconda3-2021.05-Linux-x86_64.sh
 ```
 
 And follow the instructions. 
