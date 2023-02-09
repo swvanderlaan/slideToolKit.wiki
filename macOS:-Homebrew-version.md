@@ -1,3 +1,5 @@
+**> Disclaimer: We have not fully tested our workflow and slideToolKit with newer versions of CellProfiler. Presumably `pipelines` need to be edited to fit the new version. We strongly advise to use these [instructions](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Conda-version).**
+
 Originally, we designed and tested **slideToolKit** on OS X/macOS in combination with _solely_ [`brew`](https://brew.sh). These instructions are designed for this scenario and should work. Please tell us if you run into problems, it is likely we can help you out - we have done this before. ;)
 
 These OS X/macOS versions have been used and tested, and should work:
@@ -176,9 +178,9 @@ Some pathology scanners produce proprietary `NDPI`-files. These are almost simil
 Simply go to the [NDPITools website](https://www.imnc.in2p3.fr/pagesperso/deroulers/software/ndpitools/) and following the instructions for macOS.
 
 ### Step 10 - Install CellProfiler, we prefer version 2.2.0.
-Install `CellProfiler version 2.2.0` following instructions on their [website](http://cellprofiler.org/download.shtml). Using the downloaded installer, CellProfiler will be installed in the default location (/Applications/CellProfiler).
+Install `CellProfiler version 2.2.0` following instructions on their [website](https://cellprofiler.org/releases). Using the downloaded installer, CellProfiler will be installed in the default location (`/Applications/CellProfiler`).
 
-To make the CellProfiler command line interface (CLI) available, we create a `cellprofiler` script in your `~/bin` folder. This scripts links to CellProfiler installed in your /Applications folder.
+To make the CellProfiler command line interface (CLI) available, we create a `cellprofiler` script in your `~/bin` folder. This scripts links to CellProfiler installed in your `/Applications` folder.
 
 ```
 printf '#!/bin/bash\n# run cellprofiler from CLI\n/Applications/CellProfiler.app/Contents/MacOS/CellProfiler "$@"\n' \
@@ -195,9 +197,6 @@ printf '#!/bin/bash\n# run cellprofiler from CLI\n/Applications/CellProfiler-3.1
 ```
 
 _Note: an alternative installation instruction for CellProfiler could be found [here](https://github.com/CellProfiler/CellProfiler/wiki/Source-installation-%28OS-X-and-macOS%29)_
-
-
-> Disclaimer: we have not fully tested our workflow and slideToolKit with newer versions of CellProfiler. Presumably `pipelines` need to be edited to fit the new version.
 
 ### Step 11 - Reboot.
 Reboot your system and you're done.
