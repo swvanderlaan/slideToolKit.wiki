@@ -345,6 +345,26 @@ Printing the installed versions.
 * CellProfiler version:  4.1.3
 ```
 
+### Step 5 - Install CellProfiler, we prefer version 4.1.3.
+Install `CellProfiler version 4.1.3` following instructions on their [website](https://cellprofiler.org/releases). Using the downloaded installer, CellProfiler will be installed in the default location (`/Applications/CellProfiler`).
+
+To make the CellProfiler command line interface (CLI) available, we create a `cellprofiler` script in your `~/bin` folder. This scripts links to CellProfiler installed in your `/Applications` folder.
+
+```
+printf '#!/bin/bash\n# run cellprofiler from CLI\n/Applications/CellProfiler.app/Contents/MacOS/CellProfiler "$@"\n' \
+    > ~/bin/cellprofiler && chmod -v 0755 ~/bin/cellprofiler
+
+```
+
+#### Alternative versions of CellProfiler
+We prefer version 2.2.0 because this version works best on our _high-performance computing cluster_. That said: one could easily install the latest version by simply changing the version number of CellProfiler in the command above, if needed. For example:
+
+```
+printf '#!/bin/bash\n# run cellprofiler from CLI\n/Applications/CellProfiler-4.2.5.app/Contents/MacOS/cp "$@"\n' \
+    > ~/bin/cellprofiler && chmod -v 0755 ~/bin/cellprofiler
+```
+
+
 --------------
 
 <sup>_Inspired by_</sup>
