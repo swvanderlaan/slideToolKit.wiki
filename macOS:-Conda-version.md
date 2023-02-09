@@ -364,6 +364,96 @@ printf '#!/bin/bash\n# run cellprofiler from CLI\n/Applications/CellProfiler-mac
     > ~/bin/cellprofiler && chmod -v 0755 ~/bin/cellprofiler
 ```
 
+#### Some notes
+
+##### macOS security
+It is very likely you can't run `CellProfiler` because of the tight security settings - through Gatekeeper - within macOS.
+
+You can try and run this:
+
+```
+sudo spctl --master-disable
+```
+
+And the, you should be able to open the `CellProfiler`-app and run `CellProfiler` on the command line: 
+
+```
+cellprofiler413 -c -r -p $(pwd)/pipeLines/HE.cp413.v1.0.cppipe --file-list files2cp.txt -o IMG1.HE/cp_output/
+```
+
+##### Using --file-list
+When you're running `CellProfiler` on the command line and use `--file-list` you should make sure that the files in the files-list are given with [the _full_ path](https://forum.image.sc/t/javabridge-error-when-running-cellprofiler-4-1-3-macos/77037/6). 
+
+For instance, your file should look like this:
+
+```
+/Users/username/git/swvanderlaan/slideToolKit/upgrade_study/HE/IMG1.HE/IMG1.HE.tiles/IMG1.HE_009.normalized.tile.tissue.png
+/Users/username/git/swvanderlaan/slideToolKit/upgrade_study/HE/IMG1.HE/IMG1.HE.tiles/IMG1.HE_022.normalized.tile.tissue.png
+/Users/username/git/swvanderlaan/slideToolKit/upgrade_study/HE/IMG1.HE/IMG1.HE.tiles/IMG1.HE_023.normalized.tile.tissue.png
+```
+
+##### Java & Javabridge
+Make sure you have java installed:
+
+```
+java -version && /usr/libexec/java_home -V
+```
+
+Otherwise, install Java JDK:
+
+```
+brew install openjdk
+```
+
+Next, when you do `brew info openjdk`, you'll get this:
+
+```
+==> openjdk: stable 19.0.2 (bottled) [keg-only]
+Development kit for the Java programming language
+https://openjdk.java.net/
+/usr/local/Cellar/openjdk/19.0.2 (636 files, 318.7MB)
+  Poured from bottle on 2023-02-09 at 20:39:19
+From: https://github.com/Homebrew/homebrew-core/blob/HEAD/Formula/openjdk.rb
+License: GPL-2.0-only with Classpath-exception-2.0
+==> Dependencies
+Build: autoconf ✘, pkg-config ✔
+Required: giflib ✔, harfbuzz ✔, jpeg-turbo ✔, libpng ✔, little-cms2 ✔
+==> Requirements
+Build: Xcode ✘
+Required: macOS >= 10.15 ✔
+==> Caveats
+For the system Java wrappers to find this JDK, symlink it with
+  sudo ln -sfn /usr/local/opt/openjdk/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk
+
+openjdk is keg-only, which means it was not symlinked into /usr/local,
+because macOS provides similar software and installing this software in
+parallel can cause all kinds of trouble.
+
+If you need to have openjdk first in your PATH, run:
+  echo 'export PATH="/usr/local/opt/openjdk/bin:$PATH"' >> /Users/username/.bash_profile
+
+For compilers to find openjdk you may need to set:
+  export CPPFLAGS="-I/usr/local/opt/openjdk/include"
+
+==> Analytics
+install: 255,113 (30 days), 578,968 (90 days), 2,618,349 (365 days)
+install-on-request: 108,095 (30 days), 217,031 (90 days), 809,984 (365 days)
+build-error: 490 (30 days)
+```
+
+Be sure to do this:
+
+```
+sudo ln -sfn /usr/local/opt/openjdk/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk
+```
+
+Also, make sure you have `JAVA_HOME` in your `.bash_profile`
+
+```
+export JAVA_HOME="/usr/local/Cellar/openjdk/19.0.2/libexec/openjdk.jdk/Contents/Home"
+export PATH="$JAVA_HOME/bin:$PATH"
+```
+
 
 --------------
 
