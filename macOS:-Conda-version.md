@@ -375,10 +375,16 @@ You can try and run this:
 sudo spctl --master-disable
 ```
 
-And the, you should be able to open the `CellProfiler`-app and run `CellProfiler` on the command line: 
+This will disable Gatekeeper. Now, you should be able to open the `CellProfiler`-app and run `CellProfiler` on the command line: 
 
 ```
 cellprofiler413 -c -r -p $(pwd)/pipeLines/HE.cp413.v1.0.cppipe --file-list files2cp.txt -o IMG1.HE/cp_output/
+```
+
+Does it work? Be sure to _enable_ Gatekeeper again:
+
+```
+sudo spctl --master-enable
 ```
 
 ##### Using --file-list
