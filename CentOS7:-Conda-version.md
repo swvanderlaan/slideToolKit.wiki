@@ -1,4 +1,4 @@
-These instructions are for CentOS7 on a high-performance computer cluster, such as the HPC at the UMC Utrecht. Any given HPC is usually managed and users do not normally have administrator rights. Therefore it is advised to install a distribution of `anaconda`. Another advantage is that using a virtual environment within an `anaconda`-installment would preserve versions of installed packages.
+These instructions are for CentOS7 on a high-performance computer cluster, such as the HPC at the UMC Utrecht. Any given HPC is usually managed and users do not normally have administrator rights. Therefore it is advised to install a distribution of `conda`. Another advantage is that using a virtual environment within an `conda`-installment would preserve versions of installed packages.
 
 ### Step 1: check what is available on the system
 Let's first check whether some packages are installed already.
@@ -8,7 +8,7 @@ for PACK in curl cvs gcc gcc-c++ gimp git libtool openjpeg perl svn vim wget gif
 ```
 
 ### Step 2: get `conda`
-We require `conda` to have full control on the installation of required libraries and packages for `slideToolKit`, it will work with `python 3.7+`. If you want to also use this environment for deeplearning with `TensorFlow` make sure you install the `python 3.7` version of `anaconda`, `TensorFlow` is not yet optimized for newer `python` versions.
+We require `conda` to have full control on the installation of required libraries and packages for `slideToolKit`, it will work with `python 3.7+`. If you want to also use this environment for deeplearning with `TensorFlow` make sure you install the `python 3.7` version of `conda`, `TensorFlow` is not yet optimized for newer `python` versions.
 
 
 #### Step 2A: update anaconda
@@ -19,9 +19,9 @@ Perhaps `conda` is already installed. Just make sure it is up-to-date.
 conda update -n base conda
 ```
 
-#### Step 2B: installation `anaconda`
+#### Step 2B: installation `conda`
 
-You should install `anaconda`. We prefer [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh), this should be `Anaconda3-2021.05-Linux-x86_64`.
+You should install `anaconda` (or `miniconda`). We prefer [python 3.8](https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh), this should be `Anaconda3-2021.05-Linux-x86_64`, because it has many other packages for 'omics' we tend to use. A much lighter and faster version of `conda` is released as `mamba` available [here](https://github.com/mamba-org/mamba). Finding and updating packages is much faster, yet it has all the features that the 'regular' `anaconda` or `miniconda` have. So, it's up to you. Whichever you choose, the same process as described below applies for each type of `conda`.
 
 
 ```
