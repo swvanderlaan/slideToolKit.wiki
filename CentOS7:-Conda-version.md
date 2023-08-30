@@ -299,6 +299,47 @@ Printing the installed versions.
 * CellProfiler version:  4.1.3
 ```
 
+## Chapter 3: A note on installing with `mamba`
+Installing through `mamba` works a bit different - so far I haven't been able to create a proper `.yml`-file to help with this. 
+
+### Step 1: get `mamba`
+First, you'll need `mamba`. Download the right version for you system - here I used MacOSX-x86_64 because we use Rosetta2.
+
+```
+wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-MacOSX-x86_64.sh --no-check-certificate
+```
+
+You might get a message regarding the certificates, hence the addition of `--no-check-certificate`. 
+
+Next, install and following the instructions. Make sure to close and restart your Terminal-app once it's done.
+
+```
+bash Mambaforge-MacOSX-x86_64.sh
+```
+
+### Step 2: create the `cp4` environment
+Now you're ready to create the `cp4` environment.
+
+```
+mamba create --name cp4 python=3.8
+```
+
+### Step 3: install the dependencies
+We need quite a few packages to be able to (automatically) read barcodes on whole-slide images, run analyses, etc. We do this first.
+
+```
+mamba install --channel bioconda pip "numpy==1.*" matplotlib pandas openjdk scikit-learn mahotas gtk2 gtk3 "Jinja2==3.*" "inflect==5.*" "wxpython==4.*" "mysqlclient==1.*" "sentry-sdk==0.18.*" centrosome gensim FuzzyTM xarray python-javabridge bftools cairo freetype gettext giflib imagemagick java-jdk jpeg wmctrl zbar tclap
+```
+
+The `"` are important here.
+
+### Step 4: install `cellprofiler` and `opencv`
+Finally, we're ready to install `cellprofiler` and `opencv` to handle and analyse WSI.
+
+```
+pip install "cellprofiler==4.1.3" arrow pathlib opencv-contrib-python "openslide-python>=1.1.2"
+```
+
 --------------
 
 <sup>_Inspired by_</sup>
