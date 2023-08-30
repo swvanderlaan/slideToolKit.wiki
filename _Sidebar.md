@@ -39,7 +39,7 @@ Installation
 [Homebrew version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Homebrew-version)
 
 ### CentOS7
-[Anaconda version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-anaconda-version)<br>
+[Conda version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-conda-version)<br>
 [Administrator version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version)
 
 ### Legacy
