@@ -299,10 +299,10 @@ Printing the installed versions.
 * CellProfiler version:  4.1.3
 ```
 
-## Chapter 3: A note on installing with `mamba`
+### A note on installing with `mamba`
 Installing through `mamba` works a bit different - so far I haven't been able to create a proper `.yml`-file to help with this. 
 
-### Step 1: get `mamba`
+#### Step 1: get `mamba`
 First, you'll need `mamba`. Download the right version for you system - here I used MacOSX-x86_64 because we use Rosetta2.
 
 ```
@@ -317,14 +317,14 @@ Next, install and following the instructions. Make sure to close and restart you
 bash Mambaforge-MacOSX-x86_64.sh
 ```
 
-### Step 2: create the `cp4` environment
+#### Step 2: create the `cp4` environment
 Now you're ready to create the `cp4` environment.
 
 ```
 mamba create --name cp4 python=3.8
 ```
 
-### Step 3: install the dependencies
+#### Step 3: install the dependencies
 We need quite a few packages to be able to (automatically) read barcodes on whole-slide images, run analyses, etc. We do this first.
 
 ```
@@ -333,7 +333,7 @@ mamba install --channel bioconda pip "numpy==1.*" matplotlib pandas openjdk scik
 
 The `"` are important here.
 
-### Step 4: install `cellprofiler` and `opencv`
+#### Step 4: install `cellprofiler` and `opencv`
 Finally, we're ready to install `cellprofiler` and `opencv` to handle and analyse WSI.
 
 ```
