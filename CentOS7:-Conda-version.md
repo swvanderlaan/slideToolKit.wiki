@@ -1,4 +1,4 @@
-These instructions are for CentOS7 on a high-performance computer cluster, such as the HPC at the UMC Utrecht. Any given HPC is usually managed and users do not normally have administrator rights. Therefore it is advised to install a distribution of `conda`. Another advantage is that using a virtual environment within an `conda`-installment would preserve versions of installed packages.
+These instructions are for Rocky8 on a high-performance computer cluster, such as the HPC at the UMC Utrecht. Any given HPC is usually managed and users do not normally have administrator rights. Therefore it is advised to install a distribution of `conda`. Another advantage is that using a virtual environment within an `conda`-installment would preserve versions of installed packages.
 
 ### Step 1: check what is available on the system
 Let's first check whether some packages are installed already.
@@ -75,7 +75,9 @@ prepend_path("PATH", pathJoin(base, "bin"))
 
 ```
 
-Your administrator can tell you precisely where these `modulefiles` should be stored. In our case, they are in a folder `/hpc/local/CentOS7/dhl_ec/etc/modulefiles/anaconda` for our group. Save the text-file as `3-8.2021.05.lua` in the `modulesfiles`-directory.
+Your administrator can tell you precisely where these `modulefiles` should be stored. In our case, they are in a folder `/hpc/local/$MY_DISTRO/dhl_ec/etc/modulefiles/anaconda` for our group. Save the text-file as `3-8.2021.05.lua` in the `modulesfiles`-directory.
+
+Also, `$MY_DISTRO` is the name of your server, _e.g._ `Rocky8` or `CentOS7`. `$MY_GROUP` is the name of your group on the server, _e.g._ `gendep`, or `depcardio`.
 
 Restart your shell:
 
@@ -93,23 +95,23 @@ module load anaconda/3-8.202105
 ### Step 4: installation slideToolkit
 Download and install the latest version of the [`slideToolKit`](https://github.com/swvanderlaan/slideToolKit) from `GitHub`. First create and go to the git directory, then download the slideToolkit.
 
-`/hpc/local/CentOS7/dhl_ec`: this is the folder where you are supposed to install software on your system.
+`/hpc/local/$MY_DISTRO/dhl_ec`: this is the folder where you are supposed to install software on your system.
 
 ```
-mkdir -p /hpc/local/CentOS7/software/dhl_ec/ && cd /hpc/local/CentOS7/software/dhl_ec
+mkdir -p /hpc/local/$MY_DISTRO/$MY_GROUP/software/ && cd /hpc/local/$MY_DISTRO/$MY_GROUP/software
 ```
 ```
-if [ -d /hpc/local/CentOS7/software/dhl_ec/slideToolKit/.git ]; then \
-		cd /hpc/local/CentOS7/software/dhl_ec/slideToolKit && git pull; \
+if [ -d /hpc/local/$MY_DISTRO/$MY_GROUP/software/slideToolKit/.git ]; then \
+		cd /hpc/local/$MY_DISTRO/$MY_GROUP/software/slideToolKit && git pull; \
 	else \
-		cd /hpc/local/CentOS7/software/dhl_ec/ && git clone https://github.com/swvanderlaan/slideToolKit.git; \
+		cd /hpc/local/$MY_DISTRO/$MY_GROUP/software/ && git clone https://github.com/swvanderlaan/slideToolKit.git; \
 	fi
 ```
 
 Add symbolic links in `~/bin/`. Now the slideToolkit will be availabe in your PATH. Adding the slideToolkit tools to your PATH makes it easier to acces the slideToolkit commands.
 
 ```
-mkdir -p ~/bin/ && ln -s -f -v /hpc/local/CentOS7/software/dhl_ec/slideToolKit/slide* ~/bin/
+mkdir -p ~/bin/ && ln -s -f -v /hpc/local/$MY_DISTRO/$MY_GROUP/software/slideToolKit/slide* ~/bin/
 ```
 
 ### Step 5: install a virtual environment
@@ -149,8 +151,8 @@ This results in the following for example:
 ```
 # conda environments:
 #
-base                  *  /hpc/local/CentOS7/dhl_ec/software/Anaconda3_2021_05/
-cp4                      /hpc/local/CentOS7/dhl_ec/software/Anaconda3_2021_05/envs/cp4
+base                  *  /hpc/local/Rocky8/dhl_ec/software/Anaconda3_2021_05/
+cp4                      /hpc/local/Rocky8/dhl_ec/software/Anaconda3_2021_05/envs/cp4
 ```
 
 ##### Installing additional python packages
@@ -251,7 +253,7 @@ prereq("graphicsmagick/1.3.26")
 
 ```
 
-Save the text-file as `/hpc/local/CentOS7/dhl_ec/etc/modulefiles/slidetoolkit/version1.0.lua` in the `modulesfiles`-directory.
+Save the text-file as `/hpc/local/Rocky8/dhl_ec/etc/modulefiles/slidetoolkit/version1.0.lua` in the `modulesfiles`-directory.
 
 Restart your shell:
 
