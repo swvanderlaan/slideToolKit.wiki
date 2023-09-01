@@ -39,7 +39,7 @@ Installation
 [Homebrew version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Homebrew-version)
 
 ### Linux
-[Rocky 8 Conda version (default/preferred)](https://github.com/swvanderlaan/slideToolKit/wiki/Rocky8:-Conda-version)<br>
+[Rocky 8 Conda version (default/preferred)](https://github.com/swvanderlaan/slideToolKit/wiki/Rocky8:-Conda%E2%80%90version)<br>
 [CentOS7 Conda version with modules](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-Conda-version-with-modules)<br>
 [Administrator version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version)
 
