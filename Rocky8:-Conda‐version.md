@@ -12,7 +12,7 @@ Perhaps `conda` is already installed. Just make sure it is up-to-date and move t
 conda update -n base conda
 ```
 
-## Step 2: installation `conda`
+## Step 2B: installation `conda`
 
 ### Versions and installation
 
