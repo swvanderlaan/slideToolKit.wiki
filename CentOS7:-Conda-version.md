@@ -7,7 +7,7 @@ Let's first check whether some packages are installed already.
 for PACK in curl cvs gcc gcc-c++ gimp git libtool openjpeg perl svn vim wget giflib-devel libjpeg-devel libtiff-devel libpng-devel freetype-devel; do echo "* checking [ "$PACK" ]...."; command -v "$PACK"; echo "---------"; echo ""; done
 ```
 
-Make a list of those that aren't installed and add them to your `conda`. No worries, below in [**Controlling the virtual environment**](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7%3A-Conda-version/_edit#controlling-the-virtual-environment) you'll learn how to install. 
+Make a list of those that aren't installed and add them to your `conda`. No worries, below in [**Controlling the virtual environment**](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7%3A-Conda-version/#controlling-the-virtual-environment) you'll learn how to install. 
 
 ### Step 2: get `conda`
 We require `conda` to have full control on the installation of required libraries and packages for `slideToolKit`, it will work with `python 3.7+`. If you want to also use this environment for deeplearning with `TensorFlow` make sure you install the `python 3.7` version of `conda`, `TensorFlow` is not yet optimized for newer `python` versions.
@@ -165,7 +165,7 @@ The big advantage of using `conda` is that you can create a virtual environment 
 conda install -n cp4 [package]
 ```
 
-Don't forget to specify the virtual environment, because otherwise the package will be installed in the root `python` installation. You can use this to install any missing packages that are required, that you discovered above in [**Step 1**](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7%3A-Conda-version/_edit#step-1-check-what-is-available-on-the-system). 
+Don't forget to specify the virtual environment, because otherwise the package will be installed in the root `python` installation. You can use this to install any missing packages that are required, that you discovered above in [**Step 1**](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7%3A-Conda-version/#step-1-check-what-is-available-on-the-system). 
 
 
 ##### Deactivating/exiting the virtual environment
