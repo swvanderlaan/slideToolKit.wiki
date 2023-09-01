@@ -40,6 +40,12 @@ bash Mambaforge-Linux-x86_64.sh
 
 And follow the instructions. 
 
+When prompted to indicate what the location of the installation should be, we do put it somewhere everyone can use it.
+
+```
+/hpc/local/$MY_DISTRO/$MY_GROUP/software/mambaforge3
+```
+
 
 ### Wrap-up installation
 
