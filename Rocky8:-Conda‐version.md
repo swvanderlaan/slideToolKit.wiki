@@ -19,10 +19,11 @@ conda update -n base conda
 There are multiple flavors of `conda`: `anaconda`, `miniconda`, or `mamba`. The former is famous and bloated; `miniconda` is a much lighter version which will work for most cases. `mamba` is a `C++` re-implementation of `conda` and (therefore) super-fast. Finding and updating packages is much faster, yet it has all the features that the 'regular' `anaconda` or `miniconda` have.
 That said, it's really up to you. Whichever you choose, the same process as described below applies for each type of `conda`.
 
-*Choose your `Conda`*
-[`anaconda`](https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh), this should be `Anaconda3-2021.05-Linux-x86_64`. 
-[`miniconda`](https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh), this should be `Miniconda3-latest-Linux-x86_64`.
-[`mamba`](https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh), this should be `Mambaforge-Linux-x86_64`. 
+**Choose your `Conda`**
+
+* [`anaconda`](https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh), this should be `Anaconda3-2021.05-Linux-x86_64`. 
+* [`miniconda`](https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh), this should be `Miniconda3-latest-Linux-x86_64`.
+* [`mamba`](https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh), this should be `Mambaforge-Linux-x86_64`. 
 
 We prefer `mamba`.
 
