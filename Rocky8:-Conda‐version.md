@@ -157,7 +157,7 @@ Next, you activate this environment - you 'step' inside of it as it were.
 Now, you can install everything in one go.
 
 ```
-mamba install --channel bioconda pip numpy matplotlib pandas openjdk scikit-learn mahotas gtk2 Jinja2 inflect wxpython mysqlclient sentry-sdk centrosome gensim FuzzyTM xarray python-javabridge bftools cairo freetype gettext giflib imagemagick java-jdk jpeg wmctrl zbar tclap && pip install cellprofiler arrow pathlib opencv-contrib-python openslide-python
+mamba install --channel bioconda pip numpy matplotlib pandas openjdk scikit-learn mahotas gtk2 Jinja2 inflect wxpython mysqlclient sentry-sdk centrosome gensim FuzzyTM xarray python-javabridge bftools cairo freetype gettext giflib imagemagick java-jdk jpeg wmctrl zbar tclap openslide-python && pip install cellprofiler arrow pathlib opencv-contrib-python 
 ```
 
 The `--channel bioconda` flag indicates that some libraries/packages should be looked for in `bioconda`.
