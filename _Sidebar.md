@@ -6,45 +6,45 @@
 [General instructions](https://github.com/swvanderlaan/slideToolKit/wiki/General-instructions)
 
 ### slideToolKit scripts
-slideAppend.sh
-slideAppendGCT.sh
-slideCompare.sh
-slideConvert
+slideAppend.sh<br>
+slideAppendGCT.sh<br>
+slideCompare.sh<br>
+slideConvert<br>
 [slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
 [slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract.py)<br>
 [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo.py)<br>
-slideJobChecker
-slideMacro
-slideMacro.py
-slideMask
-slideRename
-slideRename.py
-slideThumb
-slideThumb.py
+slideJobChecker<br>
+slideMacro<br>
+slideMacro.py<br>
+slideMask<br>
+slideRename<br>
+slideRename.py<br>
+slideThumb<br>
+slideThumb.py<br>
 
 ### slideQuantify
-slideQuantify
-slideQuantify_1_expresshist_mask.sh
-slideQuantify_2_expresshist_tile.sh
-slideQuantify_3_tile_normalizing.sh
-slideQuantify_4_cellprofiler.sh
-slideQuantify_5_wrapup.sh
+slideQuantify<br>
+slideQuantify_1_expresshist_mask.sh<br>
+slideQuantify_2_expresshist_tile.sh<br>
+slideQuantify_3_tile_normalizing.sh<br>
+slideQuantify_4_cellprofiler.sh<br>
+slideQuantify_5_wrapup.sh<br>
 
 ### slideQuantifyOSX
-slideQuantifyOSX
+slideQuantifyOSX<br>
 slideQuantify_cellprofiler.sh<br>
 slideQuantify_mask.sh<br>
 slideQuantify_normalizing.sh<br>
 slideQuantify_tiling.sh<br>
-slideQuantify_wrapup.sh
+slideQuantify_wrapup.sh<br>
 
 ### Other scripts
 slideJobsCellProfiler<br>
 slideReset<br>
-slideSQLheader
-slideToolKitTest.py
+slideSQLheader<br>
+slideToolKitTest.py<br>
 
 Installation
 ### macOSX
