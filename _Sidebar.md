@@ -10,11 +10,11 @@ slideAppend.sh<br>
 slideAppendGCT.sh<br>
 slideCompare.sh<br>
 slideConvert<br>
-[slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
+[slideDirectory]<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
-[slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract.py)<br>
-[slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
-[slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo.py)<br>
+[slideExtract.py]<br>
+[slideInfo]<br>
+[slideInfo.py]<br>
 slideJobChecker<br>
 slideMacro<br>
 slideMacro.py<br>
