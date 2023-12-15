@@ -6,6 +6,7 @@
 [General instructions](https://github.com/swvanderlaan/slideToolKit/wiki/General-instructions)
 
 ### slideToolKit scripts
+slide2Tiles<br>
 slideAppend.sh<br>
 slideAppendGCT.sh<br>
 slideCompare.sh<br>
