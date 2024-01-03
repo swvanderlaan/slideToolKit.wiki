@@ -45,7 +45,7 @@ slideQuantify_wrapup.sh<br>
 slideJobsCellProfiler<br>
 slideReset<br>
 slideSQLheader<br>
-slideToolKitTest.py<br>
+[slideToolKitTest.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideToolKitTest.py)<br>
 
 Installation
 ### macOSX
