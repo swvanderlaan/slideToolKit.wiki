@@ -11,11 +11,11 @@ slideAppend.sh<br>
 slideAppendGCT.sh<br>
 slideCompare.sh<br>
 slideConvert<br>
-[slideDirectory]<br>
+slideDirectory<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
-[slideExtract.py]<br>
-[slideInfo]<br>
-[slideInfo.py]<br>
+slideExtract.py<br>
+slideInfo<br>
+slideInfo.py<br>
 slideJobChecker<br>
 slideMacro<br>
 slideMacro.py<br>
@@ -45,19 +45,19 @@ slideQuantify_wrapup.sh<br>
 slideJobsCellProfiler<br>
 slideReset<br>
 slideSQLheader<br>
-[slideToolKitTest.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideToolKitTest.py)<br>
+[slideToolKitTest.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideToolKitTest)<br>
 
-Installation
-### macOSX
+### Installation
+#### macOSX
 [Conda version (default/preferred)](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Conda-version)<br>
 [Homebrew version](https://github.com/swvanderlaan/slideToolKit/wiki/macOS:-Homebrew-version)
 
-### Linux
+#### Linux
 [Rocky 8 Conda version (default/preferred)](https://github.com/swvanderlaan/slideToolKit/wiki/Rocky8:-Conda%E2%80%90version)<br>
 [CentOS7 Conda version with modules](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-Conda-version-with-modules)<br>
 [Administrator version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version)
 
-### Legacy
+#### Legacy
 [Ubuntu 16.04 LTS](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-16.04-LTS)<br>
 [Ubuntu 12.04](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-12.04)
 
