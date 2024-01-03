@@ -16,8 +16,8 @@ slideAppendGCT.sh<br>
 [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 slideJobChecker<br>
-slideMacro<br>
-slideMacro.py<br>
+[slideMacro](https://github.com/swvanderlaan/slideToolKit/wiki/slideMacro)<br>
+[slideMacro.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideMacro)<br>
 slideMask<br>
 slideRename<br>
 slideRename.py<br>
