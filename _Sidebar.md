@@ -22,8 +22,8 @@ slideMacro.py<br>
 slideMask<br>
 slideRename<br>
 slideRename.py<br>
-slideThumb<br>
-slideThumb.py<br>
+[slideThumb](https://github.com/swvanderlaan/slideToolKit/wiki/slideThumb)<br>
+[slideThumb.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideThumb)<br>
 
 ### slideQuantify
 slideQuantify<br>
