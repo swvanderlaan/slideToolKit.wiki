@@ -3,12 +3,14 @@
 Example usage:
 
 ```
-python slideToolKitTest.py --bdate 1983-05-13 [options --verbose]
+python slideToolKitTest.py --bdate 1983-05-13
 ```
 
-
-Options:
+Argument(s):
 
 * `-b`,`--bdate` Your birthdate in the format `YYYY-MM-DD`. For instance: 1983-05-13. Required.
+
+Optional argument(s):
+
 * `-v`, `--verbose` Will get all available image properties. Default: `False`. Optional.
 * `-h`, `--help` Provides the help menu. Optional.
