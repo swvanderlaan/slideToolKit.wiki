@@ -4,7 +4,7 @@
 Example usage:
 
 ```
-python slideExtract --input AE1234.SR.ndpi --levels m,6
+python slideExtract.py --input AE1234.SR.ndpi --levels m,6
 ```
 
 Argument(s):
