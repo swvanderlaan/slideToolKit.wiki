@@ -1,4 +1,4 @@
-`slideInfo ` retrieves whole-slide image information from a list of given images, allowing for quick inspection. It utilizes `ImageMagick` (`bash`-version) or the `OpenSlide` library (`python`-version) to extract properties and associated images, providing details such as dimensions, objective power, available levels, and more.
+`slideInfo` retrieves whole-slide image information from a list of given images, allowing for quick inspection. It utilizes `ImageMagick` (`bash`-version) or the `OpenSlide` library (`python`-version) to extract properties and associated images, providing details such as dimensions, objective power, available levels, and more.
 
 Two versions are available:
 
