@@ -16,7 +16,7 @@ Below some initial questions and answers. You have a question? Create an [Issue]
 
 ### Does it work on my computer?
 
-`slideToolKit` is specifically designed to process large quantities of WSIs. So, we designed it to work optimally on a Linux-based system which used SLURM to control and submit jobs. That said, almost all scripts are made such that they can be used individually on any Linux-based system with `bash` and `python3` installed. For `macOS` users we even created a standalone version of `slideQuantify` to be run locally: `slideQuantifyOSX`.
+`slideToolKit` is specifically designed to process large quantities of WSIs. So, we designed it to work optimally on a Linux-based system which used SLURM to control and submit jobs. That said, almost all scripts are made such that they can be used individually on any Linux-based system with `bash` and `python3` installed. For macOS users we even created a standalone version of `slideQuantify` to be run locally: `slideQuantifyOSX`.
 
 
 ### Should I save all the intermediate files and images?
@@ -27,6 +27,6 @@ The reason for the `bash`-version of `slide2Tiles` to take such a long time is a
 
 ### Why not Windows?
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ante lacus, efficitur sit amet urna nec, aliquam mattis velit. Nullam pellentesque, ipsum sit amet malesuada facilisis, orci diam blandit augue, eget malesuada odio ipsum ac nunc. Phasellus imperdiet ligula arcu, et cursus sapien vestibulum pharetra. Morbi ultrices pellentesque mi, nec cursus risus mattis vel. Aenean pellentesque lectus eu dolor lobortis, a ultrices lorem placerat. Fusce turpis nunc, molestie dapibus risus auctor, ornare vestibulum libero. Praesent sed magna venenatis, tincidunt magna id, vestibulum ante. Proin maximus malesuada purus nec gravida. Donec condimentum lacus in faucibus gravida. Fusce venenatis volutpat semper. Fusce semper suscipit orci, et dignissim tortor accumsan vitae. Aenean quis ligula sed ante molestie ultrices. Donec id metus quis turpis condimentum auctor ac ut quam. Etiam pretium, diam in sagittis congue, orci turpis pharetra elit, eu interdum massa sem in eros. Nulla pretium, augue quis vehicula commodo, lorem orci aliquam neque, sed viverra ipsum purus ut justo.
+Many of the computational tools to process, manage, and analyse large quantities of WSIs are written specifically for Linux-based systems. 
 
 
