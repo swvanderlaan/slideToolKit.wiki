@@ -12,7 +12,6 @@ slideAppendGCT.sh<br>
 [slideConvert](https://github.com/swvanderlaan/slideToolKit/wiki/slideConvert)<br>
 [slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
-[WRONG](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract.py)<br>
 [slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract)<br>
 [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
@@ -20,8 +19,8 @@ slideJobChecker<br>
 [slideMacro](https://github.com/swvanderlaan/slideToolKit/wiki/slideMacro)<br>
 [slideMacro.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideMacro)<br>
 slideMask<br>
-slideRename<br>
-slideRename.py<br>
+[slideRename](https://github.com/swvanderlaan/slideToolKit/wiki/slideRename)<br>
+[slideRename.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideRename)<br>
 [slideThumb](https://github.com/swvanderlaan/slideToolKit/wiki/slideThumb)<br>
 [slideThumb.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideThumb)<br>
 
