@@ -7,8 +7,8 @@
 
 ### slideToolKit scripts
 slide2Tiles<br>
-slideAppend.sh<br>
-slideAppendGCT.sh<br>
+[slideAppend.sh](https://github.com/swvanderlaan/slideToolKit/wiki/slideAppend)<br>
+[slideAppendGCT.sh](https://github.com/swvanderlaan/slideToolKit/wiki/slideAppend)<br>
 [slideConvert](https://github.com/swvanderlaan/slideToolKit/wiki/slideConvert)<br>
 [slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
@@ -41,9 +41,7 @@ slideQuantify_tiling.sh<br>
 slideQuantify_wrapup.sh<br>
 
 ### Other scripts
-slideJobsCellProfiler<br>
-slideReset<br>
-slideSQLheader<br>
+slideJobChecker<br>
 [slideToolKitTest.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideToolKitTest)<br>
 
 ### Installation
