@@ -23,16 +23,16 @@ prioritize the files based on the following criteria:
 Example usage:
 
 ```
-python slideDupIdentify.py --study_type AE --stain CD34 --output duplicate_files [options --force --dry_run --verbose]
+python slideDupIdentify.py --study_type AE --stain CD34 --output duplicate_files
 ```
 
-
-Options:
-
+Argument(s):
 * `--image-folder`, `-i` Specify the folder where images are located (default: current directory). Required.
 * `--studytype`, `-t`    Specify the study type prefix, _e.g._, AE. Required.
 * `--stain`, `-s`        Specify the stain name, _e.g._, CD34. Required.
 * `--out_file`, `-o`     Specify the output file name (without extension) to write duplicate information. Required.
+
+Optional argument(s):
 * `--force`, `-f`        Force overwrite if the output file already exists. Optional.
 * `--dry_run`, `-d`      Perform a dry run (report in the terminal, no actual file operations. Optional.
 * `--debug,` `-D`        Print debug information. Optional.
