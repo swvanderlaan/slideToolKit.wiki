@@ -12,6 +12,7 @@ slideAppendGCT.sh<br>
 [slideConvert](https://github.com/swvanderlaan/slideToolKit/wiki/slideConvert)<br>
 [slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
+[WRONG](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract.py)<br>
 [slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract)<br>
 [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
