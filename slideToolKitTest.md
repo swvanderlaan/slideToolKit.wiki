@@ -1,4 +1,4 @@
-`SCRIPT` is designed to provide a basic test whether or not `slideToolKit` was properly installed. In 95% of the cases when the output of this script is correct, `slideToolKit` and `CellProfiler` are functional and our workflow should work. It specifically tests the installation of a few very critical `python3` packages.
+`sllideToolKitTest.py` is designed to provide a basic test whether or not `slideToolKit` was properly installed. In 95% of the cases when the output of this script is correct, `slideToolKit` and `CellProfiler` are functional and our workflow should work. It specifically tests the installation of a few very critical `python3` packages.
 
 Example usage:
 
