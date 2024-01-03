@@ -12,11 +12,9 @@ python slideThumb.py --input AE1234.SR.ndpi
 ```
 
 Argument(s):
-
 * `-i`, `--input` Provide a single WSI or list of WSIs. Required.
 
 Optional argument(s):
-
 * `-d`, `--display` Also show Thumbnail on display, default simply writes thumbnails. Optional.
 * `-o`, `--outdir` Output dir, default is present working directory. Optional.
 * `-s`, `--suffix` Suffix to append to end of file, default is 'thumb' for thumbnail. Optional.
