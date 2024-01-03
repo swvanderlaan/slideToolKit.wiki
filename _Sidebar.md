@@ -9,7 +9,7 @@
 slide2Tiles<br>
 slideAppend.sh<br>
 slideAppendGCT.sh<br>
-[slideConvert](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
+[slideConvert](https://github.com/swvanderlaan/slideToolKit/wiki/slideConvert)<br>
 [slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
 [slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract.py)<br>
