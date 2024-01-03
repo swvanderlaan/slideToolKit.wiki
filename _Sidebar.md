@@ -11,7 +11,7 @@ slideAppend.sh<br>
 slideAppendGCT.sh<br>
 slideCompare.sh<br>
 slideConvert<br>
-slideDirectory<br>
+[slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
 slideExtract.py<br>
 slideInfo<br>
