@@ -1,4 +1,4 @@
-`slideMacro` retrieves whole-slide image information from a list of given images, allowing for quick inspection. It utilizes `ImageMagick` (`bash`-version) or the `OpenSlide` library (`python`-version) to extract properties and associated images, providing details such as dimensions, objective power, available levels, and more.
+`slideMacro` is designed to extract macro images from whole-slide image files (e.g., `*.TIF`, `*.ndpi`). It allows users to specify the magnification level and additional options for displaying, saving, and handling the output.
 
 Two versions are available:
 
@@ -9,12 +9,17 @@ Two versions are available:
 Example usage:
 
 ```
-python slideMacro.py --input AE1234.SR.ndpi --levels m,6
+python slideMacro.py --input AE1234.SR.ndpi
 ```
 
 Argument(s):
-* `-i`, `--input` Specifies the input, which can be either a single image file, a directory containing files, or a wildcard pattern (e.g., *.ndpi). Required.
+* `-i`, `--input` Specifies the input, which can be either a single image file, a directory containing files, or a wildcard pattern (_e.g._, `*.ndpi`). Required.
+* `-l`, `--levels` Magnification level to extract, with '6' as level 6. Try: 6. Required.
 
 Optional argument(s):
-* `-v`, `--verbose` Enables detailed information, displaying all available image properties. Optional.
+* `-o`, `--outdir` Output dir, default is present working directory. Optional.
+* `-s`, `--suffix` Suffix to append to end of file, default is 'm' for thumbnail and '#' for a given level. Optional.
+* `-t`, `--type` Output file type, default is png (which is slower), other options are tif. Optional.
+* `-f`, `--force` Force output even if it exists. Optional.
+* `-v`, `--verbose` While writing images also display image properties. Optional.
 * `-h`, `--help` Show this help message and exit. Optional.
