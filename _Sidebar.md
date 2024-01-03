@@ -41,7 +41,6 @@ slideQuantify_tiling.sh<br>
 slideQuantify_wrapup.sh<br>
 
 ### Other scripts
-slideJobChecker<br>
 [slideToolKitTest.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideToolKitTest)<br>
 
 ### Installation
