@@ -12,6 +12,7 @@
 [slideConvert](https://github.com/swvanderlaan/slideToolKit/wiki/slideConvert)<br>
 [slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
+[slideEMask](https://github.com/swvanderlaan/slideToolKit/wiki/slideEMask_slideNormalize)<br>
 [slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract)<br>
 [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
@@ -20,6 +21,7 @@
 [slideMacro](https://github.com/swvanderlaan/slideToolKit/wiki/slideMacro)<br>
 [slideMacro.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideMacro)<br>
 [slideMask](https://github.com/swvanderlaan/slideToolKit/wiki/slideMask)<br>
+[slideNormalize](https://github.com/swvanderlaan/slideToolKit/wiki/slideNormalize)<br>
 [slideRename](https://github.com/swvanderlaan/slideToolKit/wiki/slideRename)<br>
 [slideRename.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideRename)<br>
 [slideThumb](https://github.com/swvanderlaan/slideToolKit/wiki/slideThumb)<br>
@@ -43,7 +45,6 @@ slideQuantify_wrapup.sh<br>
 
 ### Other scripts
 [slideToolKitTest.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideToolKitTest)<br>
-[slideEMask_slideNormalize](https://github.com/swvanderlaan/slideToolKit/wiki/slideEMask_slideNormalize)<br>
 
 ### Installation
 #### macOSX
