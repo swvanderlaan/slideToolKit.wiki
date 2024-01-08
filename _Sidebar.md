@@ -52,12 +52,12 @@ slideQuantify_wrapup.sh<br>
 
 #### Linux
 [Rocky 8 Conda version (default/preferred)](https://github.com/swvanderlaan/slideToolKit/wiki/Rocky8:-Conda%E2%80%90version)<br>
-[CentOS7 Conda version with modules](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-Conda-version-with-modules)<br>
-[Administrator version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version)
 
 #### Legacy
 [Ubuntu 16.04 LTS](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-16.04-LTS)<br>
 [Ubuntu 12.04](https://github.com/swvanderlaan/slideToolKit/wiki/Ubuntu-12.04)
+[CentOS7 Conda version with modules](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-Conda-version-with-modules)<br>
+[Administrator version](https://github.com/swvanderlaan/slideToolKit/wiki/CentOS7:-administrator-version)
 
 ### [Requirements](https://github.com/swvanderlaan/slideToolKit/wiki/Requirements)
 
