@@ -8,7 +8,7 @@
 The `bash` version relies on external commands like `convert` and `tiffinfo` (part of the [ImageMagick](https://imagemagick.org) toolkit) and `Perl`.
 
 **Argument(s):**
-- `**-f, --file <filename>`**
+- **`-f, --file <filename>`**
   - Specify the virtual slide file from which to extract the thumbnail.
 
 **Optional argument(s):**
