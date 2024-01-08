@@ -5,6 +5,7 @@
 * This is a `python3` implementation which is much faster than the `bash` version.
 
 ### Bash version
+The `bash` version relies on external commands like `convert` and `tiffinfo` (part of the [ImageMagick](https://imagemagick.org) toolkit) and `Perl`.
 
 **Argument(s):**
 - `**-f, --file <filename>`**
