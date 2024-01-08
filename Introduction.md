@@ -1,8 +1,8 @@
-## The slideToolKit workflow
+## The slideToolKit workflow<img align="right" height="200" src=https://github.com/swvanderlaan/slideToolKit/blob/master/images/slideToolKit_logo_print_transparent.png>
 
-The **slideToolKit** is a collection of open-source scripts to handle each step from digital slide to the storage of your results. A common **slideToolKit** workflow consists of four consecutive steps.
+The **slideToolKit** is a collection of open-source scripts to handle each step from digital whole-slide images (WSI) to the storage of your results. A common **slideToolKit** workflow consists of four consecutive steps.
 
-In the first step, _acquisition_, whole slide images are collected and converted to TIFF files. In the second step, _preparation_, all the required files are created and organized. The third step, _tiles_, creates multiple manageable tiles to count. The fourth step, _analysis_, is the actual tissue analysis and saves the results in a meaningful data set.
+In the **first step**, _acquisition_, whole slide images are collected and converted to TIFF files. In the **second step**, _preparation_, all the required files are created and organized. The **third step**, _tiles_, creates multiple manageable tiles to count. The **fourth step**, _analysis_, is the actual tissue analysis and saves the results in a meaningful data set.
 
 A set of tools is designed for each step. Instructions on how to use each tool can be found running the `--help` flag (e.g. `slideConvert --help`).
 
@@ -11,15 +11,25 @@ Here you can find a [graphical workflow](slideToolkit.workflow.tif?raw=true) for
 ### Step 1 - acquisition
 Most slide scanners are, in addition to their own proprietary format, capable of storing the digital slides in pyramid TIFF files. The slideToolkit uses the Bio-Formats library to convert other microscopy formats (Bio-Formats supports over 120 different file formats, [openmicroscopy.org](www.openmicroscopy.org)) into the compatible pyramid TIFF format if needed. TIFF is a tag-based file format for raster images. A TIFF file can hold multiple images in a single file, this is known as a multi-layered TIFF. The term "Pyramid TIFF" is used to describe a multi-layered TIFF file that wraps a sequence of raster images that each represents the same image at increasing resolutions. The different layers contain, among others, the slide label and multiple enlargements of the tissue on the slide.
 
-Some slides do not have the proper filenames. Sometimes you want the filename to be exactly like the content of the barcode, sometimes you want all your slides to start with the project name (e.g. MyProject.original.slide.name.TIF). slideRename makes it easy to rename multiple slides at once.
+Some slides do not have the proper filenames. Sometimes you want the filename to be exactly like the content of the barcode, sometimes you want all your slides to start with the project name (_e.g._ `MyProject.original.slide.name.TIF`). [`slideRename`](https://github.com/swvanderlaan/slideToolKit/wiki/slideRename) makes it easy to rename multiple slides at once.
 
-To read whole slide images, the open-source libTIFF libraries and the OpenSlide libraries are used. These libraries are also applied to extract metadata (e.g. scan time, magnification and image compression) of the scanned slides. Descriptive information about the slide is stored as metadata and contains, for example, pixels per micrometer, presence of different layers, and scan date. For image processing we use ImageMagick. ImageMagick is a command-line image manipulation tool that is fast, highly adjustable and capable of handling big pyramid TIFF files.
+To read whole slide images, the open-source `libTIFF` libraries and the `OpenSlide` libraries are used. These libraries are also applied to extract metadata (_e.g._ scan time, magnification and image compression) of the scanned slides. Descriptive information about the slide is stored as metadata and contains, for example, pixels per micrometer, presence of different layers, and scan date. 
+
+#### ImageMagick and OpenSlide/OpenCV
+For image processing we use [ImageMagick](https://imagemagick.org/) in `bash`-versions of some scripts, and `OpenSlide` and `OpenCV` in `python`-versions. ImageMagick is a command-line image manipulation tool that is fast, highly adjustable and capable of handling big pyramid TIFF files. Generally we recommend to use the `python`-version as this offers more speed than `bash`-versions, and more flexibility in terms of reading image-formats through the `OpenSlide` and `OpenCV` libraries.
 
 The tools designed for step 1:
 
-- `slideConvert`, convert different file types of whole slide images to TIFF format.
-- `slideRename`, Rename virtual slides, this methods supports auto-renaming using barcodes.
-- `slideInfo`, fetch slide metadata (resolution, dates, magnification, etc).
+- **`slideConvert`**
+  - Convert different file types of WSI to TIFF format.
+- **`slideDirectory`**
+  - Creates staging directories to process images.
+- **`slideDirectory`**
+  - Creates staging directories to process images.
+- **`slideRename`**
+  - Rename virtual slides, this methods supports auto-renaming using barcodes.
+- **`slideInfo`**
+  - Fetch slide metadata (resolution, dates, magnification, _et cetera_).
 
 
 ### Step 2 - preparation
