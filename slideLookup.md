@@ -7,7 +7,10 @@ default output name of the log file, and `--copy-dir` will change the log-output
 extra information (--verbose) if requested.
 
 Example usage:
+
+```
 python slideLookup.py --samples AE4211 AE3422  --dir CD14 CD3 [options: --copy --copy-dir /home/user/Desktop/ --verbose]
+```
 
 Options:
 * `--samples`, `-s`       List of whole-slide image (WSI) samples, _e.g._ `AE4211` `AE3422`. Required.
