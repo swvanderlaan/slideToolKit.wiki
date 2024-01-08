@@ -19,7 +19,7 @@
 [slideLookup](https://github.com/swvanderlaan/slideToolKit/wiki/slideLookup)<br>
 [slideMacro](https://github.com/swvanderlaan/slideToolKit/wiki/slideMacro)<br>
 [slideMacro.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideMacro)<br>
-slideMask<br>
+[slideMask](https://github.com/swvanderlaan/slideToolKit/wiki/slideMask)<br>
 [slideRename](https://github.com/swvanderlaan/slideToolKit/wiki/slideRename)<br>
 [slideRename.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideRename)<br>
 [slideThumb](https://github.com/swvanderlaan/slideToolKit/wiki/slideThumb)<br>
