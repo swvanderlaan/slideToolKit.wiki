@@ -45,7 +45,7 @@ mkdir -pv ~/bin/ && \
 	ln -s -f -v ~/git/slideNormalize/binaries/slideNormalize_mac ~/bin/slideNormalize
 ```
 
-### Example usages
+### Example usage
 
 The program uses the `TCLAP` library for command-line argument parsing. Here is the list of command-line arguments:
 
