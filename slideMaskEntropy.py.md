@@ -8,3 +8,5 @@ We assume that `slideMask` has been run, but all the *.mask.png are of bad quali
 `for FILE in $(pwd)/*.macro.PNG ; do echo "* Processing [ "$FILE" ]..."; slideMaskEntropy.py "$FILE"; done`
 
 https://github.com/swvanderlaan/slideEMask
+
+https://github.com/swvanderlaan/slideNormalize
