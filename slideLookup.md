@@ -12,10 +12,12 @@ Example usage:
 python slideLookup.py --samples AE4211 AE3422  --dir CD14 CD3 --verbose
 ```
 
-Options:
+Argument(s):
 * `--samples`, `-s`       List of whole-slide image (WSI) samples, _e.g._ `AE4211` `AE3422`. Required.
 * `--dir`, `-d`           List of directories, _e.g._ `CD14` `CD3`. Required. Default: `CD3`, `CD34`, `CD66b`, `CD68`, `EVG`, `FIBRIN`, `GLYCC`, `HE`, `SMA`, `SR`, `SR_POLARIZED`.
 * `--study_type`, `-t`    Specify the study type prefix, _e.g._, `AE` or `AAA` (no other option is possible). Required.
+
+Optional argument(s):
 * `--log`, `-l`           Specify the log-filename which will be of the form [`todays_date`.`study_type`.slideLookup.`log`.log]. Optional. By default the log file will be written to the current working directory.
 * `--copy`, `-c`          Copy files to copy-dir. Optional.
 * `--copy_dir`, `-cd`     Specify the directory to copy files to. Optional. By default the files will be copied to the following directory: `../VirtualSlides/Projects/histo_lookups`.
