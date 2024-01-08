@@ -14,7 +14,6 @@
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
 [slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract)<br>
 [slideMaskEntropy.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideMaskEntropy.py)<br>
-[slideMaskEntropy](https://github.com/swvanderlaan/slideToolKit/wiki/slideMaskEntropy)<br>
 [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideJobChecker](https://github.com/swvanderlaan/slideToolKit/wiki/slideJobChecker)<br>
