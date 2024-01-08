@@ -2,14 +2,14 @@
 and is of the form [`todays_date`.`study_type`.slideLookup.`log`.log]. 
 
 Optionally, the found files can be copied (`--copy`) to another directory (`--copy-dir`). By default, the
-files will be copied to the following directory: [ ../VirtualSlides/Projects/histo_lookups ].  The `--log` flag will change the 
+files will be copied to the following directory: `../VirtualSlides/Projects/histo_lookups`.  The `--log` flag will change the 
 default output name of the log file, and `--copy-dir` will change the log-output directory too. It provides 
-extra information (--verbose) if requested.
+extra information (`--verbose`) if requested.
 
 Example usage:
 
 ```
-python slideLookup.py --samples AE4211 AE3422  --dir CD14 CD3 [options: --copy --copy-dir /home/user/Desktop/ --verbose]
+python slideLookup.py --samples AE4211 AE3422  --dir CD14 CD3 --verbose
 ```
 
 Options:
@@ -18,7 +18,7 @@ Options:
 * `--study_type`, `-t`    Specify the study type prefix, _e.g._, `AE` or `AAA` (no other option is possible). Required.
 * `--log`, `-l`           Specify the log-filename which will be of the form [`todays_date`.`study_type`.slideLookup.`log`.log]. Optional. By default the log file will be written to the current working directory.
 * `--copy`, `-c`          Copy files to copy-dir. Optional.
-* `--copy_dir`, `-cd`     Specify the directory to copy files to. Optional. By default the files will be copied to the following directory: [ `../VirtualSlides/Projects/histo_lookups` ].
+* `--copy_dir`, `-cd`     Specify the directory to copy files to. Optional. By default the files will be copied to the following directory: `../VirtualSlides/Projects/histo_lookups`.
 * `--verbose`, `-v`       Print extra information. Optional.
 * `--version`, `-V`       Print version. Optional.
 * `--help`, `-h`          Print help message. Optional.
