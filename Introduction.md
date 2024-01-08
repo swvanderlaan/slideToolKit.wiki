@@ -37,14 +37,18 @@ In the following steps multiple output files for each slide are created. For eac
 
 Thumbnails contain a photo of the whole slide, including the label. This makes it easy to identify your slides.
 
-In digital image manipulation, a mask defines what part of the image will be analyzed and what part will be hidden. Usually a mask can be defined as black (hidden) or white (not hidden). The slideToolkit creates a mask and a miniature version of the whole slide image using convert (from the ImageMagick library). To create the maks: the image is blurred, this will remove dust and speckles. Now, the white background is identified using a fuzzy, non-stringent selection and then background is replaced with black. Settings for blur and fuzziness can be found and changed in the slideMask tool. Generated masks can be adjusted manually in an image editor of choice (such as the freely available GNU Image Manipulation Program; [GIMP](http://www.gimp.org)). Sometimes this is necessary to remove unwanted areas on the whole slide image (like marker stripes or air bubbles under the coverslip).
+In digital image manipulation, a mask defines what part of the image will be analyzed and what part will be hidden. Usually a mask can be defined as black (hidden) or white (not hidden). The **slideToolkit** creates a mask and a miniature version of the whole slide image using `convert` (from the `ImageMagick` library). To create the masks the image is blurred, this will remove dust and speckles. Now, the white background is identified using a fuzzy, non-stringent selection and then background is replaced with black. Settings for blur and fuzziness can be found and changed in the slideMask tool. Generated masks can be adjusted manually in an image editor of choice (such as the freely available GNU Image Manipulation Program; [`GIMP`](http://www.gimp.org)). Sometimes this is necessary to remove unwanted areas on the whole slide image (like marker stripes or air bubbles under the coverslip).
 
 The tools designed for step 2:
 
-- `slideDirectory`, create a staging directory per slide.
-- `slideThumb`, create slide thumbnail, including label (in *PNG* format).
-- `slideMacro`, create a scaled macro version from a slide (in *PNG* format).
-- `slideEntropyMasker`, create image masks form PNG-files.
+- `slideDirectory`
+  - Create a staging directory per slide.
+- `slideThumb`
+  - Create slide thumbnail, including label (in `.png`-format).
+- `slideMacro`
+  - Create a scaled macro version from a slide (in `.png`-format).
+- `slideEntropyMasker`
+  - Create image masks form `.png`-files using image-entropy.
 
 Note: As sometimes the former `slideMask` was unable to make proper masks, especially when the contrast between tissue and background is very low, we created `slideEntropyMasker`.
 
