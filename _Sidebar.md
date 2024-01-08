@@ -6,7 +6,7 @@
 [General instructions](https://github.com/swvanderlaan/slideToolKit/wiki/General-instructions)
 
 ### slideToolKit scripts
-slide2Tiles<br>
+[slide2Tiles](https://github.com/swvanderlaan/slideToolKit/wiki/slide2Tiles)<br>
 [slideAppend.sh](https://github.com/swvanderlaan/slideToolKit/wiki/slideAppend)<br>
 [slideAppendGCT.sh](https://github.com/swvanderlaan/slideToolKit/wiki/slideAppend)<br>
 [slideConvert](https://github.com/swvanderlaan/slideToolKit/wiki/slideConvert)<br>
