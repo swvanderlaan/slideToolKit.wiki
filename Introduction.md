@@ -43,23 +43,19 @@ The tools designed for step 2:
 
 - `slideDirectory`
   - Create a staging directory per slide.
-- `slideThumb`
-  - Create slide thumbnail, including label (in `.png`-format).
+- `slideExtract`
+  - Extract a slide thumbnail, including label, and scaled macro version of the WSI (in `.png`-format).
 - `slideMacro`
   - Create a scaled macro version from a slide (in `.png`-format).
+- `slideThumb`
+  - Create slide thumbnail, including label from a slide (in `.png`-format).
+
+Note: As sometimes the former `slideMask` was unable to make proper masks, especially when the contrast between tissue and background is very low, we created `slideEntropyMasker`. 
+
 - `slideEntropyMasker`
-  - Create image masks form `.png`-files using image-entropy.
-
-Note: As sometimes the former `slideMask` was unable to make proper masks, especially when the contrast between tissue and background is very low, we created `slideEntropyMasker`.
-
-###### UPDATE THIS SECTION #####
-###### Installation instructions for `slideMaskEntropy.py`:
-`pip install numpy matplotlib scikit-image`
-
-###### Usage of `slideMaskEntropy.py`:
-We assume that `slideMask` has been run, but all the *.mask.png are of bad quality.
-
-`for FILE in $(pwd)/*.macro.PNG ; do echo "* Processing [ "$FILE" ]..."; slideMaskEntropy.py "$FILE"; done`
+  - Create a scaled masked macro version from a slide (in `.png`-format) using image entropy.
+- `slideMask`
+  - Create a scaled masked macro version from a slide (in `.png`-format) using `ImageMagick`.
 
 
 ### Step 3 - tiles
@@ -68,6 +64,7 @@ Image analysis of memory intensive, whole 20x representations of the digitized s
 The tools designed for step 3:
 
 - `slide2Tiles`, cut virtual slide into tiles.
+
 
 ### Step 4 - analysis
 At this step, multiple tiles containing tissue data have been made. And now the different objects in this tissue can be identified. Although you can use any image analysis program from now on, we prefer [CellProfiler](http://www.cellprofiler.org). CellProfiler is designed to quantitatively measure phenotypes from thousands of images automatically without training in computer vision or programming. CellProfiler can run using a graphical user interface (GUI) or a command-line interface (CLI). Using the CellProfiler’s GUI, different algorithms for image analysis are available as individual modules that can be modified and placed in sequential order to form a pipeline. Such a pipeline can be used to identify and measure biological objects and features in images. Pipelines can be stored and reused in future projects. The CLI can be used to run the pipeline for actual image analysis.
