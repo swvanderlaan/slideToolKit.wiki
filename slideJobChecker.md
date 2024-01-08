@@ -1,9 +1,5 @@
 `slideJobChecker` is designed to check the consistency of slideToolKit runs by analyzing error files in a given project directory. The script looks for specific patterns in error files related to different analysis steps and generates `readme` files summarizing the results.
 
-Two versions are available:
-* `slideAppend.sh` will concatenate the standard `.csv`-output.
-* `slideAppendGCT.sh` will concatenate the `.GCT`-output.
-
 Usage:
 
 ```
