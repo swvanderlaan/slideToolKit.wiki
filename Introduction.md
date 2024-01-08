@@ -4,7 +4,7 @@ The **slideToolKit** is a collection of open-source scripts to handle each step 
 
 In the **first step**, _acquisition_, whole slide images are collected and converted to TIFF files. In the **second step**, _preparation_, all the required files are created and organized. The **third step**, _tiles_, creates multiple manageable tiles to count. The **fourth step**, _analysis_, is the actual tissue analysis and saves the results in a meaningful data set.
 
-A set of tools is designed for each step. Instructions on how to use each tool can be found running the `--help` flag (e.g. `slideConvert --help`).
+A set of tools is designed for each step. Instructions on how to use each tool can be found running the `--help` flag (_e.g._ `slideConvert --help`).
 
 Here you can find a [graphical workflow](slideToolkit.workflow.tif?raw=true) for the slideToolkit.
 
