@@ -1,8 +1,8 @@
 `slideThumb` provides a command-line interface for extracting and optionally displaying thumbnails from whole-slide images. Users can customize various parameters, and the script includes helpful information about image properties and licensing. The thumbnail extraction is using `ImageMagick` (`bash`-version) or based on the `OpenSlide` library (`python`-version), and the script is designed to be flexible for different use cases.
 
 **Two versions are available:**
-* This is a `bash` implementation. 
-* This is a `python3` implementation which is much faster than the `bash` version.
+- This is a `bash` implementation. 
+- This is a `python3` implementation which is much faster than the `bash` version.
 
 ### Bash version
 The `bash` version relies on external commands like `convert` and `tiffinfo` (part of the [ImageMagick](https://imagemagick.org) toolkit) and `Perl`.
