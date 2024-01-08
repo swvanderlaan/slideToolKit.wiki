@@ -16,6 +16,7 @@ slide2Tiles<br>
 [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideJobChecker](https://github.com/swvanderlaan/slideToolKit/wiki/slideJobChecker)<br>
+[slideLookup](https://github.com/swvanderlaan/slideToolKit/wiki/slideLookup)<br>
 [slideMacro](https://github.com/swvanderlaan/slideToolKit/wiki/slideMacro)<br>
 [slideMacro.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideMacro)<br>
 slideMask<br>
