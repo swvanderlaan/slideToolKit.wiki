@@ -1,4 +1,4 @@
-`slideLookup` is designed to perform a whole-slide image (WSI) sample lookup (`--samples`) in a directory or a set of directories (`--dir`) containing WSI. By default, the script will look for the following directories: `CD3`, `CD34`, `CD66b`, `CD68`, `EVG`, `FIBRIN`, `GLYCC`, `HE`, `SMA`, `SR`, `SR_POLARIZED`. These can be changed with the `--dir` flag. By default a log file is written to the current working directory 
+`slideLookup` is designed to perform a whole-slide image (WSI) sample lookup (`--samples`) in a directory or a set of directories (`--dir`) containing WSI for a given `--study_type` (AE or AAA). By default, the script will look for the following directories: `CD3`, `CD34`, `CD66b`, `CD68`, `EVG`, `FIBRIN`, `GLYCC`, `HE`, `SMA`, `SR`, `SR_POLARIZED`. These can be changed with the `--dir` flag. By default a log file is written to the current working directory 
 and is of the form [`todays_date`.`study_type`.slideLookup.`log`.log]. 
 
 Optionally, the found files can be copied (`--copy`) to another directory (`--copy-dir`). By default, the
@@ -8,7 +8,7 @@ extra information (`--verbose`) if requested.
 
 **Example usage:**
 ```
-python slideLookup.py --samples AE4211 AE3422  --dir CD14 CD3 --verbose
+python slideLookup.py --study_type AE --samples AE4211 AE3422  --dir CD14 CD3 --verbose
 ```
 
 **Argument(s):**
