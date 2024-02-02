@@ -13,7 +13,9 @@
 [slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
 [slideEMask](https://github.com/swvanderlaan/slideToolKit/wiki/slideEMask)<br>
+slideEntropySegmentation.py<br>
 [slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract)<br>
+slideExtractTiles.py<br>
 [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideJobChecker](https://github.com/swvanderlaan/slideToolKit/wiki/slideJobChecker)<br>
@@ -27,13 +29,22 @@
 [slideThumb](https://github.com/swvanderlaan/slideToolKit/wiki/slideThumb)<br>
 [slideThumb.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideThumb)<br>
 
-### slideQuantify
-slideQuantify<br>
-slideQuantify_1_expresshist_mask.sh<br>
-slideQuantify_2_expresshist_tile.sh<br>
-slideQuantify_3_tile_normalizing.sh<br>
-slideQuantify_4_cellprofiler.sh<br>
-slideQuantify_5_wrapup.sh<br>
+### slideQuantify v1
+slideQuantify_v1<br>
+slideQuantify_v1_1_expresshist_mask.sh<br>
+slideQuantify_v1_2_expresshist_tile.sh<br>
+slideQuantify_v1_3_tile_normalizing.sh<br>
+slideQuantify_v1_4_cellprofiler.sh<br>
+slideQuantify_v1_5_wrapup.sh<br>
+
+
+### slideQuantify v2
+slideQuantify_v2<br>
+slideQuantify_v2_1_entropy_segmentation.sh<br>
+slideQuantify_v2_2_extract_tiles.sh<br>
+slideQuantify_v2_3_tile_normalizing.sh<br>
+slideQuantify_v2_4_cellprofiler.sh<br>
+slideQuantify_v2_5_wrapup.sh<br>
 
 ### slideQuantifyOSX
 slideQuantifyOSX<br>
