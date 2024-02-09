@@ -1,4 +1,4 @@
-**Usage Instructions:**<br>
+**Usage Overview:**<br>
 This script, named slideEntropySegmentation, utilizes [EntropyMasker](https://github.com/CirculatoryHealth/EntropyMasker) to generate a mask for a given whole-slide image (WSI). The resulting mask is saved in the specified masking directory.
 
 **Usage:**
