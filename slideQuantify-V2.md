@@ -6,6 +6,12 @@ This script facilitates the quantification process for a specified stain within 
 - **Last update:** 2024-01-04
 - **Version:** 2.1.3
 
+**Usage:**
+```
+./slideQuantify.sh [STAIN] [PIPELINE] [PROJECTDIR] [PROCESSFILE] [OUTPUTFILENAME] [EMAIL] [MAILSETTING] [PATCHSIZE] [OUTPUTDOWN] [MASKSDIR]
+```
+
+
 **Arguments:**
 - **STAIN**
   - Description: Name of the stain as it appears in the filenames.
