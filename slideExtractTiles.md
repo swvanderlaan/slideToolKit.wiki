@@ -6,6 +6,13 @@ This script, named slideExtractTiles, is designed to extract tiles from an input
 python slideExtractTiles.py --file <path_to_input_image> --mask <path_to_image_mask> [--out <path_to_output_directory>] [--layer <layer_number>] [--tile_size <tile_size>] [--suffix <output_folder_suffix>] [--save_mask <True/False>] [--keep_empty <True/False>] [--save_thumbnail <True/False>] [--color <masking_color>]
 ```
 
+**Example Usage:**
+```
+python slideExtractTiles.py --file example_image.ndpi --mask example_mask.jpg --out output_directory/ --layer 1 --tile_size 2000 --suffix _tiles --save_mask True --keep_empty False --save_thumbnail True --color w
+```
+
+This command will extract tiles from the input image (example_image.ndpi) using the mask image (example_mask.jpg) with the specified options and save the results in the output_directory/ directory.
+
 **Arguments:**
 
 - **`--file`**
@@ -47,10 +54,5 @@ python slideExtractTiles.py --file <path_to_input_image> --mask <path_to_image_m
   - Required: No
   - Default: 'w'
 
-**Example Usage:**
-```
-python slideExtractTiles.py --file example_image.ndpi --mask example_mask.jpg --out output_directory/ --layer 1 --tile_size 2000 --suffix _tiles --save_mask True --keep_empty False --save_thumbnail True --color w
-```
 
-This command will extract tiles from the input image (example_image.ndpi) using the mask image (example_mask.jpg) with the specified options and save the results in the output_directory/ directory.
 
