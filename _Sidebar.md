@@ -13,7 +13,7 @@
 [slideDirectory](https://github.com/swvanderlaan/slideToolKit/wiki/slideDirectory)<br>
 [slideDupIdentify.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideDupIdentify)<br>
 [slideEMask](https://github.com/swvanderlaan/slideToolKit/wiki/slideEMask)<br>
-slideEntropySegmentation.py<br>
+[slideEntropySegmentation.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideEntropySegmentation)<br>
 [slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract)<br>
 slideExtractTiles.py<br>
 [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
