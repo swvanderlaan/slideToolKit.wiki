@@ -1,5 +1,5 @@
 # slideQuantify V2
-## Description: 
+*Description:* <br>
 This script facilitates the quantification process for a specified stain within a given project directory. It operates within a SLURM-based environment.
 
 Written by: Sander W. van der Laan; Tim Bezemer; Tim van de Kerkhof; Yipei Song; Tim Peters
