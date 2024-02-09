@@ -53,14 +53,12 @@ This script facilitates the quantification process for a specified stain within 
 
 **Important Notes:**
 Here are some important notes for the slideQuantify script:
-1. Dependency on CellProfiler Pipeline: The script heavily relies on a CellProfiler pipeline (PIPELINE) for image analysis. Ensure that the pipeline provided is correctly configured for the stain being analyzed.
-2. Working Directory: The PROJECTDIR argument specifies the directory where all image subdirectories are located. Make sure to set this to the correct path.
-3. File Containing Study Numbers: The PROCESSFILE argument should point to a file containing the study numbers to be processed. Double-check that this file exists and is correctly formatted.
-4. Output File Name: The OUTPUTFILENAME argument specifies the name of the file where CellProfiler results will be stored. Ensure that this filename is appropriate for your workflow.
-5. Email Notifications: The script allows for email notifications regarding job status updates. Configure the EMAIL and MAILSETTING arguments accordingly to receive notifications as desired.
-6. Default Values: Note that some arguments have default values (PATCHSIZE and OUTPUTDOWN). Adjust these values based on your specific requirements.
-7. Optional Masks Directory: The MASKSDIR argument specifies the path to an optional directory containing masks for given images. If masks are not needed, this argument can be omitted.
-8. Error Handling: The script provides error handling and logging functionalities. Monitor the log files (errors/*.errors and logs/*.log) for any issues encountered during processing.
-9. Customization: The script provides functions for display formatting and messages. Customize these functions (echobold, echoitalic, etc.) as needed for your environment or preferences.
-10. Documentation: Ensure that you understand the script's workflow and dependencies before running it. Refer to the provided usage instructions and argument descriptions for guidance.
-11. Testing: Before running the script on a large dataset, consider testing it with a smaller subset of data to verify correctness and identify any potential issues.
+1. **Dependency on CellProfiler Pipeline:** The script heavily relies on a CellProfiler pipeline (**PIPELINE**) for image analysis. Ensure that the pipeline provided is correctly configured for the stain being analyzed.
+2. **File Containing Study Numbers:** The **PROCESSFILE** argument should point to a file containing the study numbers to be processed. Double-check that this file exists and is correctly formatted.
+3. **Output File Name:** The **OUTPUTFILENAME** argument specifies the name of the file where CellProfiler results will be stored. Ensure that this filename is appropriate for your workflow.
+4. **Email Notifications:** The script allows for email notifications regarding job status updates. Configure the **EMAIL** and **MAILSETTING** arguments accordingly to receive notifications as desired.
+5. **Default Values:** Note that some arguments have default values (**PATCHSIZE** and **OUTPUTDOWN**). Adjust these values based on your specific requirements.
+6. **Optional Masks Directory:** The **MASKSDIR** argument specifies the path to an optional directory containing masks for given images. When this argument is omitted, the masks will automatically be generated using EntropyMasker.
+7. **Error Handling:** The script provides error handling and logging functionalities. Monitor the log files (errors/*.errors and logs/*.log) for any issues encountered during processing.
+8. **Documentation:** Ensure that you understand the script's workflow and dependencies before running it. Refer to the provided usage instructions and argument descriptions for guidance.
+9. **Testing:** Before running the script on a large dataset, consider testing it with a smaller subset of data to verify correctness and identify any potential issues.
