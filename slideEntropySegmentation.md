@@ -22,7 +22,9 @@ Version Information:
 This script is version 1.0.0 of slideEntropySegmentation, last updated on 2024-01-019. It is developed by Tim S. Peters and Sander W. van der Laan. The script is provided under the MIT License, allowing users to modify, distribute, and use the software freely, subject to certain conditions. For more details, refer to the license text provided within the script or visit http://opensource.org/.
 
 **Usage:**
-```python slideEntropySegmentation.py --input_img <path_to_input_image> --masks_dir <path_to_masks_directory>```
+```
+python slideEntropySegmentation.py --input_img <path_to_input_image> --masks_dir <path_to_masks_directory>
+```
 
 
 
