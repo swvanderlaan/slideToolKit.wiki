@@ -15,7 +15,7 @@
 [slideEMask](https://github.com/swvanderlaan/slideToolKit/wiki/slideEMask)<br>
 [slideEntropySegmentation.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideEntropySegmentation)<br>
 [slideExtract.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtract)<br>
-slideExtractTiles.py<br>
+[slideExtractTiles.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideExtractTiles)<br>
 [slideInfo](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideInfo.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideInfo)<br>
 [slideJobChecker](https://github.com/swvanderlaan/slideToolKit/wiki/slideJobChecker)<br>
