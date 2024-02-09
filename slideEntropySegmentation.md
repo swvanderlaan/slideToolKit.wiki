@@ -30,11 +30,9 @@ python slideEntropySegmentation.py --input_img <path_to_input_image> --masks_dir
 
 Arguments:
 
---input_img:
-
-Description: Specify the path to the input image (NDPI or TIF format).
-Required: Yes
---masks_dir:
-
-Description: Specify the path to the directory where the generated mask image will be saved.
-Required: Yes
+* '--input_img':
+* > Description: Specify the path to the input image (NDPI or TIF format).
+* > Required: Yes
+* '--masks_dir':
+* > Description: Specify the path to the directory where the generated mask image will be saved.
+* > Required: Yes
