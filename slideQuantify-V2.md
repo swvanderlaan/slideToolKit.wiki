@@ -11,6 +11,11 @@ This script facilitates the quantification process for a specified stain within 
 ./slideQuantify.sh [STAIN] [PIPELINE] [PROJECTDIR] [PROCESSFILE] [OUTPUTFILENAME] [EMAIL] [MAILSETTING] [PATCHSIZE] [OUTPUTDOWN] [MASKSDIR]
 ```
 
+**Example Usage:**
+```
+./slideQuantify.sh FIBRIN FIBRIN.cppipe /path/to/project /path/to/processfile.txt Image.csv user@example.com FAIL 2000 1 /path/to/masks
+```
+
 
 **Arguments:**
 - **STAIN**
