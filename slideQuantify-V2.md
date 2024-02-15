@@ -11,6 +11,33 @@ This script facilitates the quantification process for a specified stain within 
 ./slideQuantify.sh [STAIN] [PIPELINE] [PROJECTDIR] [PROCESSFILE] [OUTPUTFILENAME] [EMAIL] [MAILSETTING] [PATCHSIZE] [OUTPUTDOWN] [MASKSDIR]
 ```
 
+Things to note:
+- **PROJECTDIR:**
+This directory should contain the folders _ndpi and/or _tif containing the images to process.
+e.g:
+    - _ndpi
+        - AE1....
+        - AE2....
+        - ....
+    - _tif
+        - AE3....
+        - AE4....
+        - ....
+
+- **PROCESSFILE:**
+This should be a .txt file containing a list of all study numbers to process.
+e.g:
+study_numbers.txt
+    AE1
+    AE2
+    AE3
+    AE4
+    ....
+
+- **MASKSDIR:**
+This is an optinal parameter. If used it should point to a directory containing the masks for the images you want to process.
+If left empty, masks will be created using EntropyMasker
+
 **Example Usage:**
 ```
 ./slideQuantify.sh FIBRIN FIBRIN.cppipe /path/to/project /path/to/processfile.txt Image.csv user@example.com FAIL 2000 1 /path/to/masks
