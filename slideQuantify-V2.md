@@ -13,7 +13,7 @@ This script facilitates the quantification process for a specified stain within 
 
 Things to note:
 - **PROJECTDIR:**
-This directory should contain the folders _ndpi and/or _tif containing the images to process.
+This directory should contain the folders _ndpi and/or _tif containing the images to process.<br>
 e.g:
     - _ndpi
         - AE1....
@@ -25,13 +25,12 @@ e.g:
         - ....
 
 - **PROCESSFILE:**
-This should be a .txt file containing a list of all study numbers to process.
-e.g:
-study_numbers.txt
-    AE1
-    AE2
-    AE3
-    AE4
+This should be a .txt file containing a list of all study numbers to process.<br>
+e.g: study_numbers.txt<br>
+    AE1<br>
+    AE2<br>
+    AE3<br>
+    AE4<br>
     ....
 
 - **MASKSDIR:**
