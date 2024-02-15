@@ -1,5 +1,5 @@
 **Description:**<br>
-This script automates the generation of masks for images, an essential and first step in the slideQuantify workflow. It operates within a SLURM-based environment and utilizes the EntropyMasker for mask generation.
+This script facilitates the extraction of tiles from images, the second process within the slideQuantify workflow. It operates in a SLURM-based environment and utilizes slideExtractTiles.py within slideToolKit for tile extraction.
 
 - **Written by:** Tim S. Peters
 - **E-mail:** t.s.peters-4@umcutrecht.nl
@@ -8,12 +8,12 @@ This script automates the generation of masks for images, an essential and first
 
 **Usage:**
 ```
-./slideQuantify_v2_1_entropy_segmentation.sh [project_dir] [masks_dir] [study_number]
+./slideQuantify_v2_2_extract_tiles.sh [project_dir] [masks_dir] [study_number]
 ```
 
 **Example Usage:**
 ```
-./slideQuantify_v2_1_entropy_segmentation.sh /path/to/project_dir /path/to/masks_dir AE21
+./slideQuantify_v2_2_extract_tiles.sh /path/to/project_dir /path/to/masks_dir 1 2000 AE21
 ```
 
 
@@ -23,6 +23,12 @@ This script automates the generation of masks for images, an essential and first
   - Required: Yes
 - **masks_dir**
   - Description: Path to the directory where masks for the images will be stored.
+  - Required: Yes
+- **layer**
+  - Description: Magnification layer of the image from which tiles should be extracted.
+  - Required: Yes
+- **tile_size**
+  - Description: Size of the extracted tiles.
   - Required: Yes
 - **study_number**
   - Description: Study number of the processed image.
