@@ -42,7 +42,7 @@ slideQuantify_v1_5_wrapup.sh<br>
 [slideQuantify_v2](https://github.com/swvanderlaan/slideToolKit/wiki/slideQuantify-V2)<br>
 [slideQuantify_v2_1_entropy_segmentation.sh](https://github.com/swvanderlaan/slideToolKit/wiki/slideQuantify-v2:-1-%E2%80%90-Entropy-Segmentation)<br>
 [slideQuantify_v2_2_extract_tiles.sh](https://github.com/swvanderlaan/slideToolKit/wiki/slideQuantify-v2:-2-%E2%80%90-Extract-Tiles)<br>
-slideQuantify_v2_3_tile_normalizing.sh<br>
+[slideQuantify_v2_3_tile_normalizing.sh](https://github.com/swvanderlaan/slideToolKit/wiki/slideQuantify-v2:-3-%E2%80%90-Tile-Normalizing)<br>
 slideQuantify_v2_4_cellprofiler.sh<br>
 slideQuantify_v2_5_wrapup.sh<br>
 
