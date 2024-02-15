@@ -8,7 +8,7 @@ This script facilitates the extraction of tiles from images, the second process 
 
 **Usage:**
 ```
-./slideQuantify_v2_2_extract_tiles.sh [project_dir] [masks_dir] [study_number]
+./slideQuantify_v2_2_extract_tiles.sh [project_dir] [masks_dir] [layer] [tile_size] [study_number]
 ```
 
 **Example Usage:**
