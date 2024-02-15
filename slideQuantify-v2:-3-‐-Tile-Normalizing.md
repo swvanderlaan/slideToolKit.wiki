@@ -1,5 +1,5 @@
 **Description:**<br>
-This script automates the generation of masks for images, an essential and first step in the slideQuantify workflow. It operates within a SLURM-based environment and utilizes the EntropyMasker for mask generation.
+This script designed to automate the normalization of images as part of a slideQuantify job session. Normalization ensures consistency and reliability in data interpretation by adjusting image properties to a standardized scale or format.
 
 - **Written by:** Tim S. Peters
 - **E-mail:** t.s.peters-4@umcutrecht.nl
@@ -8,22 +8,16 @@ This script automates the generation of masks for images, an essential and first
 
 **Usage:**
 ```
-./slideQuantify_v2_1_entropy_segmentation.sh [project_dir] [masks_dir] [study_number]
+./slideQuantify_v2_3_tile_normalizing.sh [tiles_dir]
 ```
 
 **Example Usage:**
 ```
-./slideQuantify_v2_1_entropy_segmentation.sh /path/to/project_dir /path/to/masks_dir AE21
+./slideQuantify_v2_3_tile_normalizing.sh /path/to/tiles_dir
 ```
 
 
 **Arguments:**
-- **project_dir**
-  - Description: Path to the project directory containing _ndpi and/or _tif folders with images.
-  - Required: Yes
-- **masks_dir**
-  - Description: Path to the directory where masks for the images will be stored.
-  - Required: Yes
-- **study_number**
-  - Description: Study number of the processed image.
+- **tiles_dir:** 
+  - Description: The directory containing the tiles to be normalized.
   - Required: Yes
