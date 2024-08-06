@@ -154,6 +154,10 @@ mamba create --name cp4 python=3.8
 Next, you activate this environment - you 'step' inside of it as it were.
 
 
+```
+mamba activate cp4
+```
+
 Now, you can install everything in one go.
 
 ```
