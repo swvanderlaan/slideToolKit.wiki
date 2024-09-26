@@ -25,7 +25,7 @@
 [slideMask](https://github.com/swvanderlaan/slideToolKit/wiki/slideMask)<br>
 [slideNormalize](https://github.com/swvanderlaan/slideToolKit/wiki/slideNormalize)<br>
 [slideRename](https://github.com/swvanderlaan/slideToolKit/wiki/slideRename)<br>
-[slideRename.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideRename)<br>
+[slideRename.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideRename.py)<br>
 [slideThumb](https://github.com/swvanderlaan/slideToolKit/wiki/slideThumb)<br>
 [slideThumb.py](https://github.com/swvanderlaan/slideToolKit/wiki/slideThumb)<br>
 
