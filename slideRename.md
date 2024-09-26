@@ -1,8 +1,8 @@
 `slideRename` is designed to display thumbnails from a list of given whole-slide images (WSI) and opens a terminal window for manual renaming. Users can interactively rename images by entering the new filename. The script ensures that the renaming process is done carefully, and it provides a manual intervention step to avoid overwriting existing files with the same name.
 
 **Two versions are available:**
-* This is a `bash` implementation. 
-* This is a `python3` implementation which is much faster than the `bash` version.
+* [This](https://github.com/swvanderlaan/slideToolKit/blob/master/slideRename) is a `bash` implementation. 
+* [This](https://github.com/swvanderlaan/slideToolKit/blob/master/slideRename.py) is a `python3` implementation which is much faster than the `bash` version.
 
 ### Bash version
 This `bash` version is designed to use [ImageMagick's](https://imagemagick.org) `convert` command, as well as the `dmtxread` and `wmctrl` libraries to rename WSI files. It can optionally use [ImageMagick](https://imagemagick.org) or [macOS Preview.app](https://support.apple.com/guide/preview/welcome/mac) to preview the file.
