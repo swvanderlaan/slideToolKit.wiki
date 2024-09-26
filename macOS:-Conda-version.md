@@ -89,12 +89,6 @@ brew install jpeg libpng libtiff openexr
 brew install eigen tbb hdf5
 ```
 
-Some package we use for genetics, and other 'big data' science.
-
-```
-brew install llvm samtools bcftools vcftools 
-```
-
 Some packages to use with [`CellProfiler`](https://cellprofiler.org) and [`slideToolKit`](https://github.com/swvanderlaan/slideToolKit). Make sure you follow the required guide to install `slideToolKit` if you need this.
 
 ```
@@ -488,16 +482,14 @@ mamba create --name cp4 python=3.8
 We need quite a few packages to be able to (automatically) read barcodes on whole-slide images, run analyses, etc. We do this first.
 
 ```
-mamba install --channel bioconda pip "numpy==1.*" matplotlib pandas openjdk scikit-learn mahotas gtk2 gtk3 "Jinja2==3.*" "inflect==5.*" "wxpython==4.*" "mysqlclient==1.*" "sentry-sdk==0.18.*" centrosome gensim FuzzyTM xarray python-javabridge bftools cairo freetype gettext giflib imagemagick java-jdk jpeg wmctrl zbar tclap
+mamba install -c conda-forge pip numpy matplotlib pandas polars-lts-cpu openjdk scikit-learn mahotas gtk2 gtk3 Jinja2 inflect wxpython mysqlclient sentry-sdk centrosome gensim FuzzyTM xarray python-javabridge bftools cairo freetype gettext giflib imagemagick java-jdk jpeg wmctrl zbar tclap openslide openslide-python
 ```
-
-The `"` are important here.
 
 ### Step 4: install `cellprofiler` and `opencv`
 Finally, we're ready to install `cellprofiler` and `opencv` to handle and analyse WSI.
 
 ```
-pip install "cellprofiler==4.1.3" arrow pathlib opencv-contrib-python "openslide-python>=1.1.2"
+pip install cellprofiler arrow pathlib opencv-contrib-python 
 ```
 
 --------------
