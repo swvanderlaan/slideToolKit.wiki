@@ -1,6 +1,6 @@
 `slideDupIdentify.py` is a Python script for identifying and managing duplicate WSI files. It processes files by their **study type** and **stain** and organizes duplicates based on a defined prioritization. The script outputs a report (CSV) with metadata on the identified duplicates and logs the entire process, ensuring clear documentation of which files were kept, moved, or skipped.
 
-## Options and Arguments:
+### Options and Arguments:
 
 | Option               | Description |
 |----------------------|-------------|
@@ -15,7 +15,7 @@
 | `--help, -h`         | **Optional**. Show help message and usage instructions. |
 | `--version, -V`      | **Optional**. Print the script version and exit. |
 
-## **Example Usage:**
+### Example Usage:
 ```bash
 python slideDupIdentify.py --image-folder /path/to/images \
                            --study-type AE \
@@ -28,7 +28,7 @@ In this example, the script will:
 2. Identify duplicates and save the information to a CSV file `duplicates_report.AE.CD34.metadata.csv`.
 3. Log details about duplicate identification and prioritization.
 
-## Duplicate Identification and Prioritization:
+### Duplicate Identification and Prioritization:
 The script uses a structured process to prioritize duplicates based on:
 - **Preferred file type**: `.ndpi` files are preferred over `.TIF`.
 - **Creation date**: The latest file is preferred.
