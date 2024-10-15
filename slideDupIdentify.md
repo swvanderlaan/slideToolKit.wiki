@@ -1,41 +1,38 @@
-**`slideDupIdentify`** identifies and organizes multiplicate files based on specified criteria, such as study type and stain name. It prioritizes multiplicates according to certain rules and provides options to output information about the multiplicates and log statistics.
+# Overview
+`slideDupIdentify.py` is a Python script for identifying and managing duplicate WSI files. It processes files by their **study type** and **stain** and organizes duplicates based on a defined prioritization. The script outputs a report (CSV) with metadata on the identified duplicates and logs the entire process, ensuring clear documentation of which files were kept, moved, or skipped.
 
-This script identifies and organizes multiplicate files based on specified criteria, such as `--output` for the
-output file name, study type (`--study_type`), stain name (`--stain`). It prioritizes multiplicates according to 
-certain rules. It provides options (`--verbose`) to output information about the multiplicates and log statistics 
-using `--log`.
+## Options and Arguments:
 
-Images are expected to be of the form `study_typestudy_number.[additional_info.]stain.[random_info.]file_extension`, 
-e.g., `AE1234.T01-12345.CD34.ndpi`, where `AE` is the `study_type`, `1234` is the `study_number`, 
-`T01-12345` is the `additional_info` and optional, `CD34` is the stain name, and `ndpi` is the `file_extension`. 
-The `random_info` is optional and can be any random string of characters, e.g. `2017-12-22_23.54.03`. The 
-`file_extension` is expected to be `ndpi` or `TIF` for the original image files. 
+| Option               | Description |
+|----------------------|-------------|
+| `--image-folder, -i` | **Optional**. The folder where the input images are located. Defaults to the current directory if not specified. |
+| `--study-type, -t`   | **Required**. The study type prefix (e.g., AE). Files must start with this prefix to be processed. |
+| `--stain, -s`        | **Required**. The stain name (e.g., CD34). Files must contain this string to be processed. |
+| `--out-file, -o`     | **Required**. The output CSV file name (without extension) for saving duplicate information. |
+| `--force, -f`        | **Optional**. Overwrite the output file if it already exists. |
+| `--dry-run, -d`      | **Optional**. Perform a dry run where no actual file operations are performed. Actions are reported to the terminal. |
+| `--debug, -D`        | **Optional**. Print debug information for troubleshooting. |
+| `--verbose, -v`      | **Optional**. Show details of all duplicate samples identified. |
+| `--help, -h`         | **Optional**. Show help message and usage instructions. |
+| `--version, -V`      | **Optional**. Print the script version and exit. |
 
-The script will move all files with the same `study_number` and `stain` name to the duplicate folder. It will 
-prioritize the files based on the following criteria:
-- There is a ndpi > keep ndpi, `keep_this_one`
-- Different creation date > keep latest file, `different_date_kept_latest`
-- Same date, different type > keep ndpi, `same_date_diff_type_kept_ndpi`
-- Same date, same type, different checksum > keep biggest, `same_date_same_type_diff_checksum_biggest`
-- Same date, same type, same checksum > keep first one, `same_date_same_type_same_checksum_keep_this_one`
-- When none of the above apply > `cannot_assign_priority`
-
-Example usage:
-
+## **Example Usage:**
+```bash
+python slideDupIdentify.py --image-folder /path/to/images \
+                           --study-type AE \
+                           --stain CD34 \
+                           --out-file duplicates_report \
+                           --verbose
 ```
-python slideDupIdentify.py --study_type AE --stain CD34 --output duplicate_files
-```
+In this example, the script will:
+1. Search `/path/to/images` for files related to the `AE` study type and `CD34` stain.
+2. Identify duplicates and save the information to a CSV file `duplicates_report.AE.CD34.metadata.csv`.
+3. Log details about duplicate identification and prioritization.
 
-Argument(s):
-* `--image-folder`, `-i` Specify the folder where images are located (default: current directory). Required.
-* `--studytype`, `-t`    Specify the study type prefix, _e.g._, AE. Required.
-* `--stain`, `-s`        Specify the stain name, _e.g._, CD34. Required.
-* `--out_file`, `-o`     Specify the output file name (without extension) to write duplicate information. Required.
+## *Duplicate Identification and Prioritization:
+The script uses a structured process to prioritize duplicates based on:
+- **Preferred file type**: `.ndpi` files are preferred over `.TIF`.
+- **Creation date**: The latest file is preferred.
+- **Checksum and size**: If files have the same type and creation date, the largest file is preferred.
 
-Optional argument(s):
-* `--force`, `-f`        Force overwrite if the output file already exists. Optional.
-* `--dry_run`, `-d`      Perform a dry run (report in the terminal, no actual file operations. Optional.
-* `--debug,` `-D`        Print debug information. Optional.
-* `--verbose`, `-V`      Print the number of duplicate samples identified. Optional.
-* `--help`, `-h`         Print this help message and exit. Optional.
-* `--version`, `-v`      Print the version number and exit. Optional.
+For each study number and stain, one prioritized file remains, and metadata about duplicates is stored in the output CSV.
