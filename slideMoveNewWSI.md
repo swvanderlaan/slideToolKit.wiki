@@ -2,7 +2,7 @@
 
 The script can also log its operations and metadata to a specified log file, offering dry-run and verbose options for more control and visibility over the process.
 
-## Options and Arguments:
+### Options and Arguments:
 
 | Option               | Description |
 |----------------------|-------------|
@@ -15,7 +15,7 @@ The script can also log its operations and metadata to a specified log file, off
 | `--verbose, -v`      | **Optional**. Print detailed information about each file operation and prioritization process. |
 | `--help, -h`         | **Optional**. Show help message and usage instructions. |
 
-#### **Example Usage:**
+### Example Usage:
 ```bash
 python slideMoveNewWSI.py --input /path/to/input \
                           --study-type AE \
@@ -29,7 +29,7 @@ In this example, the script will:
 2. Move files to `/path/to/destination`, with duplicates stored in `/path/to/destination/_duplicates`.
 3. Log actions to a file named `20241015.AE.CD34.movenewwsi.log` and save metadata to `20241015.AE.CD34.movenewwsi.metadata.csv`.
 
-## Duplicate Handling and Prioritization Logic:
+### Duplicate Handling and Prioritization Logic:
 The script uses the following criteria to prioritize files:
 - **Preferred file type**: `.ndpi` files are preferred over `.TIF`.
 - **Creation date**: The newest file is prioritized.
