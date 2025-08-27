@@ -74,9 +74,34 @@ python slideRename.py --input AE1234.SR.ndpi
 **Optional argument(s):**
 - **`-o`, `--outdir`**
   - Specifies the output directory for saving renamed images (default is the input image(s) directory). Optional.
+- **`--prefix`**
+  - Prepends a string to the output filename (`default: none`). Optional.
 - **`-s`, `--suffix`**
   - Appends a suffix to the end of the file (no suffix is added by default). Optional.
+- **`--case {none,lower,upper}`**
+  - Sets filename casing (`default: none = unchanged`). Optional.
+- **`--to-upper` / `--to-lower`**
+  - Aliases for forcing uppercase or lowercase output (overrides `--case`). Optional.
+- **`--barcode {auto,dmtx,zbar,off}`**
+  - Barcode decoding mode (default: auto).
+    - `dmtx` → DataMatrix codes (via `pylibdmtx`)
+    - `zbar` → QR/Code128/EAN/etc. (via `pyzbar`)
+    - `off` → skip barcode decoding
+- **`--preview {cv2,none}`**
+  - Controls preview window (`default = cv2`). Use none for headless/batch mode. Optional.
+- **`--resize WxH`**
+  - Resizes the label/macro image for faster preview/decoding (e.g., `--resize 800x600`). Optional.
+- **`--rotate {0,90,180,270}`**
+  - Rotates the label/macro image before preview and barcode decoding (`default = 90`). Optional.
+- **`--dry-run`**
+  - Prints the planned rename operations without moving any files. Optional.
 - **`-f`, `--force`**
-  - Forces output even if it already exists. Optional.
+  - Forces overwriting output even if it already exists. Optional.
+- **`-v`, `--verbose`**
+  - Enables detailed output (image dimensions, decoding attempts, etc.). Optional.
 - **`-h`, `--help`**
   - Show this help message and exit. Optional.
+- **`-V`, `--version`**
+  - Display version and license information.
+
+
