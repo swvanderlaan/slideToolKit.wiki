@@ -91,8 +91,23 @@ brew install eigen tbb hdf5
 
 Some packages to use with [`CellProfiler`](https://cellprofiler.org) and [`slideToolKit`](https://github.com/swvanderlaan/slideToolKit). Make sure you follow the required guide to install `slideToolKit` if you need this.
 
+
+Core WSI reader.
+
 ```
-brew install libharu imagemagick lzo opencv openslide libsvg
+brew install openslide opencv
+```
+
+Barcode libraries.
+
+```
+brew install zbar libdmtx
+```
+
+Some other libraries for other image builds.
+
+```
+brew install jpeg-turbo libtiff cairo glib libharu imagemagick lzo libsvg
 ```
 
 It is useful to also install [R](https://www.r-project.org) and [RStudio](https://www.rstudio.com) to analyse results obtained through the **slideToolKit** method. 
@@ -482,7 +497,7 @@ mamba create --name cp4 python=3.8
 We need quite a few packages to be able to (automatically) read barcodes on whole-slide images, run analyses, etc. We do this first.
 
 ```
-mamba install -c conda-forge pip numpy matplotlib pandas polars-lts-cpu openjdk scikit-learn mahotas gtk2 gtk3 Jinja2 inflect wxpython mysqlclient sentry-sdk centrosome gensim FuzzyTM xarray python-javabridge bftools cairo freetype gettext giflib imagemagick java-jdk jpeg wmctrl zbar tclap openslide openslide-python
+mamba install -c conda-forge pip numpy matplotlib pandas polars-lts-cpu openjdk scikit-learn mahotas gtk2 gtk3 Jinja2 inflect wxpython mysqlclient sentry-sdk centrosome gensim FuzzyTM xarray python-javabridge bftools cairo freetype gettext giflib imagemagick java-jdk jpeg wmctrl zbar tclap openslide openslide-python opencv-python pylibdmtx pyzbar
 ```
 
 ### Step 4: install `cellprofiler` and `opencv`
